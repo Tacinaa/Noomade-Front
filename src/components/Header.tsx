@@ -1,5 +1,6 @@
 import React from "react";
 import "../styles/header.css";
+import logo from "../assets/logo.svg"
 
 const Header: React.FC = () => {
   return (
@@ -9,7 +10,8 @@ const Header: React.FC = () => {
       </div>
 
       <div className="logo">
-        <h1>noomade</h1>
+        <img src={logo} alt="Noomade Logo" className="logo-img" />
+        {/* <h1>noomade</h1> */}
       </div>
 
       <div className="auth-buttons">
