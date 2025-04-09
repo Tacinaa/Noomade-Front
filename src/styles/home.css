@@ -95,8 +95,8 @@ p {
 .hero-btn {
   padding: 14px 32px;
   background-color: rgba(0, 0, 0, 0.25);
-  color: #7e9167;
-  border: 2.5px solid #7e9167;
+  color: #D1BFA3;
+  border: 2.5px solid #D1BFA3;
   font-size: 1.1rem;
   font-family: 'Montserrat', sans-serif;
   font-weight: 600;
@@ -116,7 +116,7 @@ p {
   top: 0; left: 0;
   width: 100%;
   height: 100%;
-  background-color: #7e9167;
+  background-color: #D1BFA3;
   transform: translateX(-100%);
   transition: transform 0.3s ease;
   z-index: 0;

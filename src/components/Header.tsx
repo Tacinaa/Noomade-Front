@@ -30,8 +30,8 @@ const Header: React.FC = () => {
       </nav>
 
       <div className="auth-buttons">
-        <button className="btn">Inscription</button>
-        <button className="btn">Connexion</button>
+        <button className="btn btn-outline">Connexion</button>
+        <button className="btn btn-filled">Inscription</button>
       </div>
     </header>
   );
