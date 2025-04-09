@@ -1,5 +1,5 @@
 import React from "react";
-import { NavLink } from "react-router-dom";
+import { NavLink, Link } from "react-router-dom";
 import "../styles/header.css";
 import logo from "../assets/logo.svg";
 
@@ -11,7 +11,9 @@ const Header: React.FC = () => {
       </div>
 
       <div className="logo">
+        <Link to="/">
         <img src={logo} alt="Noomade Logo" className="logo-img" />
+        </Link>
       </div>
 
       <nav className="nav-links">

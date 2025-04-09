@@ -29,41 +29,33 @@
   
   .btn {
     padding: 8px 16px;
-    background-color: transparent;
-    color: #7e9167;
-    border: 2px solid #7e9167;
     font-family: 'Montserrat', sans-serif;
     font-weight: 500;
     border-radius: 8px;
     cursor: pointer;
     transition: all 0.3s ease;
+    border: 2px solid #7e9167;
   }
   
-  .btn:hover {
-    background-color: #7e9167;
-    color: white;
-  } 
-
   .btn-filled {
     background-color: #7e9167;
     color: white;
-    border: 2px solid #7e9167;
-  }
-  
-  .btn-outline {
-    background-color: transparent;
-    color: #7e9167;
-    border: 2px solid #7e9167;
   }
   
   .btn-filled:hover {
     background-color: #5f7153;
   }
   
-  .btn-outline:hover {
-    background-color: #7e9167;
-    color: white;
+  .btn-outline {
+    background-color: transparent;
+    color: #7e9167;
   }
+  
+  .btn-outline:hover {
+    background-color: rgba(126, 145, 103, 0.15);
+    color: #535d4a;
+  }
+  
   
 
   body {
