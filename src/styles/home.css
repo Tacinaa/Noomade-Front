@@ -1,39 +1,150 @@
 .home-container {
-    text-align: center;
-    padding: 50px 20px;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+p {
+  font-family: "Montserrat", sans-serif;
+  color: #555;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+
+.card {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  filter: brightness(0.85);
+  transition: filter 0.3s ease;
+}
+
+.card span {
+  position: absolute;
+  bottom: 10px;
+  left: 15px;
+  color: white;
+  font-size: 1.1em;
+  font-weight: bold;
+  font-family: "Lora", serif;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.hero {
+  background-image: url("../assets/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 30px;
+  color: white;
+  text-align: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+.hero-text {
+  position: relative;
+  z-index: 2;
+  padding: 0 20px;
+}
+
+.hero-text h1 {
+  font-size: 2.8em;
+  font-family: "Lora", serif;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 1.2em;
+  font-family: "Montserrat", sans-serif;
+  margin-bottom: 20px;
+}
+
+.hero-btn {
+  padding: 14px 32px;
+  background-color: rgba(0, 0, 0, 0.25);
+  color: #7e9167;
+  border: 2.5px solid #7e9167;
+  font-size: 1.1rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  z-index: 0;
+  letter-spacing: 0.5px;
+}
+
+.hero-btn::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #7e9167;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 0;
+}
+
+.hero-btn:hover::before {
+  transform: translateX(0);
+}
+
+.hero-btn span {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-btn:hover {
+  color: white;
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
   }
-  
-  h1 {
-    color: #3a5a40;
-    font-family: "Lora", serif;
-    font-size: 36px;
-    margin-bottom: 10px;
-  }
-  
-  p {
-    font-family: "Montserrat", sans-serif;
-    color: #555;
-    font-size: 18px;
-    margin-bottom: 20px;
-  }
-  
-  .buttons-container {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-  }
-  
-  .btn {
-    padding: 10px 15px;
-    border: none;
-    background-color: #7e9167;
-    color: white;
-    border-radius: 5px;
-    font-family: "Montserrat", sans-serif;
-    cursor: pointer;
-    transition: background 0.3s ease;
-  }
-  
-  .btn:hover {
-    background-color: #535D4A;
-  }  
+}
+
+.hero {
+  background-attachment: fixed;
+}

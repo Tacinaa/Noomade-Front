@@ -1,17 +1,47 @@
-import React from "react";
+import React, { useRef } from "react";
 import "../styles/home.css";
+import tendanceImg from "../assets/tendances.png";
+import recettesImg from "../assets/recettes.png";
+import droguerieImg from "../assets/droguerie.png";
+import cosmetiqueImg from "../assets/cosmetique.png";
 
 const Home: React.FC = () => {
-  return (
-    <div className="home-container">
-      {/* <h1>Bienvenue sur Noomade</h1> */}
-      <p>Le guide de recettes par des étudiants, pour des étudiants.</p>
 
-      <div className="buttons-container">
-        <button className="btn">Tendances</button>
-        <button className="btn">Recettes</button>
-        <button className="btn">Drogueries</button>
-        <button className="btn">Cosmétiques</button>
+  const cardsRef = useRef<HTMLDivElement>(null);
+
+  const scrollToCards = () => {
+    cardsRef.current?.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  return (
+
+    <div className="home-container">
+      <div className="hero">
+        <div className="hero-text">
+          <h1>Le guide de recettes par des étudiants, pour des étudiants</h1>
+          <button className="hero-btn" onClick={scrollToCards}>
+            <span> Découvrir → </span>
+          </button>
+          </div>
+      </div>
+
+      <div ref={cardsRef} className="cards-container">
+        <div className="card">
+          <img src={tendanceImg} alt="Tendances" />
+          <span>Tendances</span>
+        </div>
+        <div ref={cardsRef} className="card">
+          <img src={recettesImg} alt="Recettes" />
+          <span>Recettes</span>
+        </div>
+        <div ref={cardsRef} className="card">
+          <img src={droguerieImg} alt="Drogueries" />
+          <span>Drogueries</span>
+        </div>
+        <div ref={cardsRef} className="card">
+          <img src={cosmetiqueImg} alt="Cosmétiques" />
+          <span>Cosmétiques</span>
+        </div>
       </div>
     </div>
   );
