@@ -107,6 +107,7 @@ p {
   overflow: hidden;
   z-index: 0;
   letter-spacing: 0.5px;
+  margin-top: 25px;
 }
 
 .hero-btn::before {
