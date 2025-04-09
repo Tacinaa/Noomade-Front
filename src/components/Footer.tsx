@@ -8,10 +8,10 @@ const Footer: React.FC = () => {
       <div className="footer-top">
         <p className="footer-slogan">Noomade — par et pour les étudiants</p>
         <div className="footer-socials">
-          <a href="https://www.instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">
+          <a href="https://www.instagram.com/noomad.e/?hl=fr" target="_blank" rel="noreferrer" aria-label="Instagram">
             <FaInstagram />
           </a>
-          <a href="https://www.tiktok.com" target="_blank" rel="noreferrer" aria-label="TikTok">
+          <a href="https://www.tiktok.com/@noomad.e?lang=fr" target="_blank" rel="noreferrer" aria-label="TikTok">
             <FaTiktok />
           </a>
         </div>

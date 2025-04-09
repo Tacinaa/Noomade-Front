@@ -1,6 +1,7 @@
 import React from "react";
+import { NavLink } from "react-router-dom";
 import "../styles/header.css";
-import logo from "../assets/logo.svg"
+import logo from "../assets/logo.svg";
 
 const Header: React.FC = () => {
   return (
@@ -11,8 +12,22 @@ const Header: React.FC = () => {
 
       <div className="logo">
         <img src={logo} alt="Noomade Logo" className="logo-img" />
-        {/* <h1>noomade</h1> */}
       </div>
+
+      <nav className="nav-links">
+        <NavLink to="/tendances" className={({ isActive }) => isActive ? "active-link" : ""}>
+          Tendances
+        </NavLink>
+        <NavLink to="/recettes" className={({ isActive }) => isActive ? "active-link" : ""}>
+          Recettes
+        </NavLink>
+        <NavLink to="/droguerie" className={({ isActive }) => isActive ? "active-link" : ""}>
+          Droguerie
+        </NavLink>
+        <NavLink to="/cosmetiques" className={({ isActive }) => isActive ? "active-link" : ""}>
+          Cosmétiques
+        </NavLink>
+      </nav>
 
       <div className="auth-buttons">
         <button className="btn">Inscription</button>
