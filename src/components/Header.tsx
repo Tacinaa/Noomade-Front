@@ -11,9 +11,9 @@ const Header: React.FC = () => {
       </div>
 
       <div className="logo">
-        <Link to="/">
-        <img src={logo} alt="Noomade Logo" className="logo-img" />
-        </Link>
+        <a href="/">
+          <img src={logo} alt="Noomade Logo" className="logo-img" />
+        </a>
       </div>
 
       <nav className="nav-links">

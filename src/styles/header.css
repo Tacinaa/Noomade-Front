@@ -113,4 +113,18 @@
   .active-link {
     color: #7e9167;
     font-weight: 600;
+  }
+
+  .logo {
+    cursor: pointer;
+  }
+
+  .logo-img {
+    height: 5em;
+    width: auto;
+    transition: transform 0.3s ease;
+  }
+  
+  .logo-img:hover {
+    transform: scale(1.05);
   }  
