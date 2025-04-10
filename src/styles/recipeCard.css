@@ -1,0 +1,62 @@
+.recipe-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+    color: inherit;
+  }
+  
+  .recipe-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .recipe-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  .recipe-content {
+    padding: 16px;
+  }
+  
+  .recipe-title {
+    font-size: 1.3rem;
+    font-family: "Lora", serif;
+    color: #535d4a;
+    margin-bottom: 4px;
+  }
+  
+  .recipe-time {
+    font-size: 0.85rem;
+    color: #959381;
+    font-family: "Montserrat", sans-serif;
+    margin-bottom: 8px;
+  }
+  
+  .recipe-accroche {
+    font-size: 0.95rem;
+    font-family: "Montserrat", sans-serif;
+    color: #555;
+    margin-bottom: 12px;
+  }
+  
+  .recipe-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .recipe-tag {
+    font-size: 0.75rem;
+    background-color: #d1bfa3;
+    color: #535d4a;
+    font-family: "Montserrat", sans-serif;
+    padding: 4px 10px;
+    border-radius: 999px;
+    text-transform: lowercase;
+  }  
