@@ -1,7 +1,7 @@
 import React from "react";
 import { NavLink } from "react-router-dom";
 import "../styles/header.css";
-import logo from "../assets/logo.svg";
+import logo from "../assets/images/logos/logo.svg";
 import { FaSearch } from "react-icons/fa";
 
 const Header: React.FC = () => {

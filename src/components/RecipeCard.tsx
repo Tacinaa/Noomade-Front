@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import "../styles/recipeCard.css";
+import Tag from "./Tag";
 
 type RecipeCardProps = {
   id: number;
@@ -27,11 +28,9 @@ const RecipeCard: React.FC<RecipeCardProps> = ({
         <p className="recipe-time">{durée}</p>
         <p className="recipe-accroche">{accroche}</p>
         <div className="recipe-tags">
-          {tags.map((tag, index) => (
-            <span className="recipe-tag" key={index}>
-              {tag}
-            </span>
-          ))}
+        {tags.map((tag, index) => (
+          <Tag key={index} label={tag} />
+        ))}
         </div>
       </div>
     </Link>

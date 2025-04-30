@@ -1,0 +1,19 @@
+.recettes-container {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .recettes-title {
+    font-family: "Lora", serif;
+    font-size: 2rem;
+    color: #535d4a;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  .recettes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+  }

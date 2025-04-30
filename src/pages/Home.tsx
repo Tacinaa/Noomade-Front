@@ -1,9 +1,9 @@
 import React, { useRef } from "react";
 import "../styles/home.css";
-import tendanceImg from "../assets/tendances.png";
-import recettesImg from "../assets/recettes.png";
-import droguerieImg from "../assets/droguerie.png";
-import cosmetiqueImg from "../assets/cosmetique.png";
+import tendanceImg from "../assets/images/bannieres/tendances.png";
+import recettesImg from "../assets/images/bannieres/recettes.png";
+import droguerieImg from "../assets/images/bannieres/droguerie.png";
+import cosmetiqueImg from "../assets/images/bannieres/cosmetique.png";
 
 const Home: React.FC = () => {
 

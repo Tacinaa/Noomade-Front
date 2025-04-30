@@ -8,6 +8,8 @@
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     transition: transform 0.3s ease;
     color: inherit;
+    width: 100%;
+    max-width: 350px;
   }
   
   .recipe-card:hover {
@@ -45,12 +47,6 @@
     margin-bottom: 12px;
   }
   
-  .recipe-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  
   .recipe-tag {
     font-size: 0.75rem;
     background-color: #d1bfa3;
@@ -59,4 +55,11 @@
     padding: 4px 10px;
     border-radius: 999px;
     text-transform: lowercase;
+  }  
+
+  .recettes-grid {
+    display: flex;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    justify-items: start;
   }  
