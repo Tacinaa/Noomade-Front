@@ -10,10 +10,77 @@
     color: #535d4a;
     margin-bottom: 30px;
     text-align: center;
+    margin-top: 0;
   }
   
   .recettes-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 30px;
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    scroll-snap-type: x mandatory; 
+    -ms-overflow-style: none;  
+    scrollbar-width: none;
   }
+  
+  .recettes-grid::-webkit-scrollbar {
+    display: none;
+  }  
+
+  .recettes-group {
+    margin-bottom: 40px;
+  }
+
+  .recettes-subtitle {
+    font-family: "Lora", serif;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #535d4a;
+    border-bottom: 2px solid #d1bfa3;
+    padding-bottom: 6px;
+  }
+  
+  .recettes-scroll-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-inline: 100px;
+  }
+  
+  .recettes-grid {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    margin-inline: -40px;
+    padding: 10px 0;
+  }
+  
+  .recettes-grid::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: white;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 2;
+    padding: 0 10px;
+    color: #7e9167;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+  }
+  
+  .scroll-btn.left {
+    left: 0;
+  }
+  
+  .scroll-btn.right {
+    right: 0;
+  }  
