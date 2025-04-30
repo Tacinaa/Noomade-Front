@@ -6,21 +6,23 @@ import Home from "./pages/Home";
 import Tendances from "./pages/Tendances";
 import Recettes from "./pages/Recettes";
 import "./styles/header.css";
-
+import "./styles/app.css"; 
 const App: React.FC = () => {
   return (
     <Router>
-      <Header />
+      <div className="page-container">
+        <Header />
 
-      <main>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/Tendances" element={<Tendances />} />
-          <Route path="/recettes" element={<Recettes />} />
-        </Routes>
-      </main>
+        <main className="content-wrap">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/tendances" element={<Tendances />} />
+            <Route path="/recettes" element={<Recettes />} />
+          </Routes>
+        </main>
 
-      <Footer />
+        <Footer />
+      </div>
     </Router>
   );
 };
