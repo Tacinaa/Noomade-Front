@@ -53,7 +53,7 @@ p {
 }
 
 .hero {
-  background-image: url("../assets/hero.jpg");
+  background-image: url("../assets/images/bannieres/hero.jpg");
   background-size: cover;
   background-position: center;
   height: 60vh;
