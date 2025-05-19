@@ -32,9 +32,9 @@ const Home: React.FC = () => {
           <span>Tendances</span>
         </Link>
 
-        <Link to="/recettes" className="card">
+        <Link to="/alimentaire" className="card">
           <img src={recettesImg} alt="Recettes" />
-          <span>Recettes</span>
+          <span>Alimentaire</span>
         </Link>
 
         <Link to="/droguerie" className="card">
