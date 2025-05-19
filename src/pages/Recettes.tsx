@@ -1,9 +1,21 @@
 import React, { useEffect, useState } from "react";
 import RecipeCard from "../components/RecipeCard";
-import saladeImg from "../assets/images/recettes/salade.jpg";
-import gratinImg from "../assets/images/recettes/gratin.jpg";
-import smoothieImg from "../assets/images/recettes/smoothie.jpg";
 import "../styles/recettes.css";
+import saladeImg from "../assets/images/recettes/salade.jpg";
+import gratinPatateDouceImg from "../assets/images/recettes/gratin_patate_douce.jpg"
+import jusCarotteImg from "../assets/images/recettes/jus carote orange.jpg"
+import laitAvoineImg from "../assets/images/recettes/lait avoine.jpg"
+import mousseChocoImg from "../assets/images/recettes/mousse chocolat.jpg"
+import patesChampiImg from "../assets/images/recettes/pates_champignons.jpg"
+import rizSauteImg from "../assets/images/recettes/riz_saute_aux_legumes.jpg"
+import smoothieFraiseBananeImg from "../assets/images/recettes/smoothie banane fraise.jpg"
+import soupeConcombreImg from "../assets/images/recettes/soupe_concombre.jpg"
+import tabouleImg from "../assets/images/recettes/taboule.jpg"
+import tartePommeImg from "../assets/images/recettes/tarte aux pommes.jpg"
+import patesPouletBroco from "../assets/images/recettes/pates broco poulet.jpg"
+import lasagnesLegume from "../assets/images/recettes/lasagnes legumes.jpg"
+import curryPoisChiche from "../assets/images/recettes/curry pois chiche.jpg"
+
 
 type Recette = {
   id: number;
@@ -16,70 +28,133 @@ type Recette = {
 };
 
 const recettes: Recette[] = [
-  {
-    id: 1,
-    image: saladeImg,
-    titre: "Salade veggie rapide",
-    durée: "15 min",
-    accroche: "Une salade fraîche et croquante pour les midis pressés.",
-    tags: ["végétarien", "rapide"],
-    type: "entrée",
-  },
-  {
-    id: 1,
-    image: saladeImg,
-    titre: "Salade veggie rapide",
-    durée: "15 min",
-    accroche: "Une salade fraîche et croquante pour les midis pressés.",
-    tags: ["végétarien", "rapide"],
-    type: "entrée",
-  },
-  {
-    id: 1,
-    image: saladeImg,
-    titre: "Salade veggie rapide",
-    durée: "15 min",
-    accroche: "Une salade fraîche et croquante pour les midis pressés.",
-    tags: ["végétarien", "rapide"],
-    type: "entrée",
-  },
-  {
-    id: 1,
-    image: saladeImg,
-    titre: "Salade veggie rapide",
-    durée: "15 min",
-    accroche: "Une salade fraîche et croquante pour les midis pressés.",
-    tags: ["végétarien", "rapide"],
-    type: "entrée",
-  },
-  {
-    id: 1,
-    image: saladeImg,
-    titre: "Salade veggie rapide",
-    durée: "15 min",
-    accroche: "Une salade fraîche et croquante pour les midis pressés.",
-    tags: ["végétarien", "rapide"],
-    type: "entrée",
-  },
-  {
-    id: 2,
-    image: gratinImg,
-    titre: "Gratin de patates douces",
-    durée: "40 min",
-    accroche: "Un plat réconfortant et simple à préparer.",
-    tags: ["healthy", "sans gluten"],
-    type: "plat",
-  },
-  {
-    id: 3,
-    image: smoothieImg,
-    titre: "Smoothie banane-fraise",
-    durée: "5 min",
-    accroche: "Un boost d’énergie naturel et sucré.",
-    tags: ["boisson", "sucré", "vegan"],
-    type: "boisson",
-  },
-];
+    {
+      id: 1,
+      image: saladeImg,
+      titre: "Salade veggie rapide",
+      durée: "15 min",
+      accroche: "Une salade fraîche et croquante pour les midis pressés.",
+      tags: ["végétarien", "rapide"],
+      type: "entrée",
+    },
+    {
+      id: 2,
+      image: tabouleImg,
+      titre: "Taboulé de quinoa",
+      durée: "20 min",
+      accroche: "Un taboulé frais, riche en protéines végétales.",
+      tags: ["vegan", "sans gluten"],
+      type: "entrée",
+    },
+    {
+      id: 3,
+      image: soupeConcombreImg,
+      titre: "Soupe froide de concombre",
+      durée: "10 min",
+      accroche: "Idéal pour l’été, léger et désaltérant.",
+      tags: ["rapide", "léger"],
+      type: "entrée",
+    },
+    {
+      id: 4,
+      image: gratinPatateDouceImg,
+      titre: "Gratin de patates douces",
+      durée: "40 min",
+      accroche: "Un plat réconfortant et simple à préparer.",
+      tags: ["healthy", "sans gluten"],
+      type: "plat",
+    },
+    {
+      id: 5,
+      image: patesChampiImg,
+      titre: "Pâtes aux champignons",
+      durée: "25 min",
+      accroche: "Une recette crémeuse et savoureuse.",
+      tags: ["végétarien"],
+      type: "plat",
+    },
+    {
+      id: 6,
+      image: rizSauteImg,
+      titre: "Riz sauté aux légumes",
+      durée: "30 min",
+      accroche: "Un classique asiatique revisité en version healthy.",
+      tags: ["vegan", "rapide"],
+      type: "plat",
+    },
+    {
+      id: 7,
+      image: smoothieFraiseBananeImg,
+      titre: "Smoothie banane-fraise",
+      durée: "5 min",
+      accroche: "Un boost d’énergie naturel et sucré.",
+      tags: ["boisson", "sucré", "vegan"],
+      type: "boisson",
+    },
+    {
+      id: 8,
+      image: laitAvoineImg,
+      titre: "Lait d’avoine maison",
+      durée: "10 min",
+      accroche: "Une alternative végétale simple à faire soi-même.",
+      tags: ["boisson", "sans lactose"],
+      type: "boisson",
+    },
+    {
+      id: 9,
+      image: jusCarotteImg,
+      titre: "Jus de carotte-orange",
+      durée: "5 min",
+      accroche: "Vitamines et fraîcheur pour bien commencer la journée.",
+      tags: ["boisson", "vitaminé"],
+      type: "boisson",
+    },
+    {
+      id: 10,
+      image: mousseChocoImg,
+      titre: "Mousse au chocolat vegan",
+      durée: "15 min",
+      accroche: "Crémeuse et intense, sans œufs ni lait.",
+      tags: ["dessert", "vegan", "rapide"],
+      type: "dessert",
+    },
+    {
+      id: 11,
+      image: tartePommeImg,
+      titre: "Tarte aux pommes légère",
+      durée: "45 min",
+      accroche: "Un dessert fruité et peu sucré.",
+      tags: ["dessert", "sans sucre"],
+      type: "dessert",
+    },
+    {
+        id: 14,
+        image: patesPouletBroco,
+        titre: "Pâtes au poulet et brocolis",
+        durée: "30 min",
+        accroche: "Un plat riche en protéines et glucides pour soutenir ta prise de masse.",
+        tags: ["prise de masse", "rapide"],
+        type: "plat",
+      },      
+    {
+        id: 12,
+        image: lasagnesLegume,
+        titre: "Lasagnes de légumes",
+        durée: "50 min",
+        accroche: "Des lasagnes savoureuses et sans viande.",
+        tags: ["végétarien", "confort food"],
+        type: "plat",
+      },
+      {
+        id: 13,
+        image: curryPoisChiche,
+        titre: "Curry de pois chiches",
+        durée: "35 min",
+        accroche: "Un plat épicé et nourrissant à base de légumineuses.",
+        tags: ["vegan", "sans gluten"],
+        type: "plat",
+      }
+  ];  
 
 const groupByType = (recettes: Recette[]) => {
   return recettes.reduce((acc, recette) => {

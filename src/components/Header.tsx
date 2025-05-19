@@ -22,8 +22,8 @@ const Header: React.FC = () => {
         <NavLink to="/tendances" className={({ isActive }) => isActive ? "active-link" : ""}>
           Tendances
         </NavLink>
-        <NavLink to="/recettes" className={({ isActive }) => isActive ? "active-link" : ""}>
-          Recettes
+        <NavLink to="/alimentaire" className={({ isActive }) => isActive ? "active-link" : ""}>
+          Alimentaire
         </NavLink>
         <NavLink to="/droguerie" className={({ isActive }) => isActive ? "active-link" : ""}>
           Droguerie

@@ -4,6 +4,7 @@ import tendanceImg from "../assets/images/bannieres/tendances.png";
 import recettesImg from "../assets/images/bannieres/recettes.png";
 import droguerieImg from "../assets/images/bannieres/droguerie.png";
 import cosmetiqueImg from "../assets/images/bannieres/cosmetique.png";
+import { Link } from "react-router-dom";
 
 const Home: React.FC = () => {
 
@@ -26,22 +27,25 @@ const Home: React.FC = () => {
       </div>
 
       <div ref={cardsRef} className="cards-container">
-        <div className="card">
+        <Link to="/tendances" className="card">
           <img src={tendanceImg} alt="Tendances" />
           <span>Tendances</span>
-        </div>
-        <div ref={cardsRef} className="card">
+        </Link>
+
+        <Link to="/recettes" className="card">
           <img src={recettesImg} alt="Recettes" />
           <span>Recettes</span>
-        </div>
-        <div ref={cardsRef} className="card">
+        </Link>
+
+        <Link to="/droguerie" className="card">
           <img src={droguerieImg} alt="Drogueries" />
           <span>Drogueries</span>
-        </div>
-        <div ref={cardsRef} className="card">
+        </Link>
+
+        <Link to="/cosmetiques" className="card">
           <img src={cosmetiqueImg} alt="Cosmétiques" />
           <span>Cosmétiques</span>
-        </div>
+        </Link>
       </div>
     </div>
   );
