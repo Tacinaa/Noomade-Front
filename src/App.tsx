@@ -17,7 +17,7 @@ const App: React.FC = () => {
         <main className="content-wrap">
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/tendances" element={<Tendances />} />
+            <Route path="/articles" element={<Tendances />} />
             <Route path="/alimentaire" element={<Recettes />} />
             <Route path="/recette/:id" element={<FicheRecette/>} />
           </Routes>

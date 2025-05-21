@@ -212,7 +212,7 @@ const Tendances: React.FC = () => {
 
     return (
         <div className="tendances-container">
-            <h2 className="tendances-title">Les Tendances du Moment</h2>
+            <h2 className="tendances-title">Bienvenue sur le blog de Noomade</h2>
             {Object.entries(grouped).map(([categorie, tendances]) => (
                 <div key={categorie} className="tendances-group">
                     <h3 className="tendances-subtitle">
