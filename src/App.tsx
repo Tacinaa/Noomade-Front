@@ -8,9 +8,12 @@ import Recettes from "./pages/Recettes";
 import "./styles/header.css";
 import "./styles/app.css"; 
 import FicheRecette from "./pages/FicheRecette";
+import ScrollToTop from "./components/ScrollToTop";
+
 const App: React.FC = () => {
   return (
     <Router>
+      <ScrollToTop />
       <div className="page-container">
         <Header />
 
