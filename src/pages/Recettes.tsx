@@ -11,21 +11,40 @@ type Recette = {
   accroche: string;
   tags: string[];
   type: string;
-  histoire:string;
+  histoire: string;
   ingredients: string[];
   instructions: string;
 };
 
+const desiredOrder = ["plat", "entrée", "dessert", "boisson"];
+
 const groupByType = (recettes: Recette[]) => {
-  return recettes.reduce((acc, recette) => {
+  const grouped = recettes.reduce((acc, recette) => {
     if (!acc[recette.type]) acc[recette.type] = [];
     acc[recette.type].push(recette);
     return acc;
   }, {} as { [key: string]: Recette[] });
+
+  Object.keys(grouped).forEach(type => {
+    grouped[type].sort((a, b) => b.id - a.id);
+  });
+
+  return grouped;
 };
 
 const Recettes: React.FC = () => {
-  const grouped = useMemo(() => groupByType(recettesData), []);
+  const grouped = useMemo(() => {
+    const rawGrouped = groupByType(recettesData);
+    const sortedGrouped: { [key: string]: Recette[] } = {};
+
+    desiredOrder.forEach(type => {
+      if (rawGrouped[type]) {
+        sortedGrouped[type] = rawGrouped[type];
+      }
+    });
+
+    return sortedGrouped;
+  }, []);
 
   const scrollLeft = (type: string) => {
     const container = document.getElementById(`grid-${type}`);
@@ -56,11 +75,10 @@ const Recettes: React.FC = () => {
   };
 
   useEffect(() => {
-  updateScrollState();
-  window.addEventListener("resize", updateScrollState);
-
-  return () => window.removeEventListener("resize", updateScrollState);
-}, []); 
+    updateScrollState();
+    window.addEventListener("resize", updateScrollState);
+    return () => window.removeEventListener("resize", updateScrollState);
+  }, []);
 
   useEffect(() => {
     const listeners: (() => void)[] = [];
