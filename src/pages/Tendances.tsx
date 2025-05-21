@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import TrendCard from "../components/TrendCard";
 import "../styles/tendances.css";
 import { Comment } from "../components/CommentSection";
-
+import { useLocation } from "react-router-dom";
 
 import imgVoyage2 from "../assets/images/recettes/jus carote orange.jpg";
 import imgNature1 from "../assets/images/recettes/lait avoine.jpg";
@@ -138,6 +138,20 @@ const groupByCategorie = (tendances: Tendance[]) => {
 };
 
 const Tendances: React.FC = () => {
+    const location = useLocation();
+    const searchParams = new URLSearchParams(location.search);
+    const articleId = searchParams.get('article');
+    const [selectedTendance, setSelectedTendance] = useState<Tendance | null>(null);
+
+    useEffect(() => {
+        if (articleId) {
+            const article = tendances.find(t => t.id === parseInt(articleId));
+            if (article) {
+                setSelectedTendance(article);
+            }
+        }
+    }, [articleId]);
+
     const grouped = groupByCategorie(tendances);
 
     const scrollLeft = (categorie: string) => {
@@ -228,7 +242,11 @@ const Tendances: React.FC = () => {
 
                         <div className="tendances-grid" id={`grid-${categorie}`}>
                             {tendances.map((tendance) => (
-                                <TrendCard key={tendance.id} {...tendance} />
+                                <TrendCard 
+                                    key={tendance.id} 
+                                    {...tendance} 
+                                    onClick={() => setSelectedTendance(tendance)}
+                                />
                             ))}
                         </div>
 
@@ -240,6 +258,17 @@ const Tendances: React.FC = () => {
                     </div>
                 </div>
             ))}
+            {selectedTendance && (
+                <div className="modal-overlay" onClick={() => setSelectedTendance(null)}>
+                    <div className="modal-content" onClick={e => e.stopPropagation()}>
+                        <button className="modal-close" onClick={() => setSelectedTendance(null)}>×</button>
+                        <h2>{selectedTendance.titre}</h2>
+                        <img src={selectedTendance.image} alt={selectedTendance.titre} />
+                        <p className="modal-date">{selectedTendance.date}</p>
+                        <div className="modal-description">{selectedTendance.description}</div>
+                    </div>
+                </div>
+            )}
         </div>
     );
 };
