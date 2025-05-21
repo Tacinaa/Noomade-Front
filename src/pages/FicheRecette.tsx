@@ -54,6 +54,7 @@ const suggestions = getSuggestions();
 
       <h3 className="fiche-section-title">Préparation</h3>
       <p className="fiche-instructions">{recette.instructions}</p>
+      <br/>
 
       {suggestions.length > 0 && (
         <>
