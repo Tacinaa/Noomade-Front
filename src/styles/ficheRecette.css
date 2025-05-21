@@ -23,8 +23,16 @@
 }
 
 .fiche-duree {
+  font-size: 1rem;
+  color: #777;
   font-weight: 500;
   margin-bottom: 10px;
+}
+
+.icon-clock {
+  margin-right: 6px;
+  vertical-align: middle;
+  color: #7e9167;
 }
 
 .fiche-accroche {
@@ -66,21 +74,22 @@
 .fiche-suggestions {
   display: flex;
   gap: 20px;
+  justify-content: center;
+  flex-wrap: nowrap;
   overflow-x: auto;
   padding: 10px 0;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
   -ms-overflow-style: none;
+  max-width: none;
 }
 
-.fiche-suggestions::-webkit-scrollbar {
-  display: none; 
+.fiche-suggestions-wrapper {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  padding: 0;
 }
 
-.fiche-suggestions > * {
-  flex: 0 0 auto;
-  scroll-snap-align: start;
-}
 
 .fiche-suggestions-title {
   font-family: "Lora", serif;
@@ -97,6 +106,8 @@
   margin-top: 30px;
   margin-bottom: 10px;
   color: #535d4a;
+  border-bottom: 1px solid #e0dcd0;
+  padding-bottom: 4px;
 }
 
 .fiche-ingredients {
@@ -112,8 +123,27 @@
   color: #444;
 }
 
+.fiche-histoire {
+  background-color: #f8f4ef;
+  border-left: 4px solid #d1bfa3;
+  padding: 15px;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
 @media (max-width: 600px) {
   .fiche-image {
     max-height: 200px;
+  }
+
+  .fiche-suggestions {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 10px;
+  }
+
+  .fiche-suggestions > * {
+    flex: 0 0 auto;
   }
 }
