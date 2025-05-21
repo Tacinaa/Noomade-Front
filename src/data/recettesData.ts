@@ -1,16 +1,16 @@
-import saladeImg from "../assets/images/recettes/salade.jpg";
-import gratinPatateDouceImg from "../assets/images/recettes/gratin_patate_douce.jpg";
-import jusCarotteImg from "../assets/images/recettes/jus carote orange.jpg";
-import laitAvoineImg from "../assets/images/recette/lait d'avoine.jpg";
-import mousseChocoImg from "../assets/images/recettes/mousse chocolat.jpg";
-import patesChampiImg from "../assets/images/recettes/pates_champignons.jpg";
-import smoothieFraiseBananeImg from "../assets/images/recettes/smoothie banane fraise.jpg";
-import soupeConcombreImg from "../assets/images/recettes/soupe_concombre.jpg";
-import tabouleImg from "../assets/images/recettes/taboule.jpg";
-import tartePommeImg from "../assets/images/recettes/tarte aux pommes.jpg";
-import patesPouletBroco from "../assets/images/recettes/pates broco poulet.jpg";
-import lasagnesLegume from "../assets/images/recettes/lasagnes legumes.jpg";
-import curryPoisChiche from "../assets/images/recettes/curry pois chiche.jpg";
+// import saladeImg from "../assets/images/recettes/salade.jpg";
+// import gratinPatateDouceImg from "../assets/images/recettes/gratin_patate_douce.jpg";
+// import jusCarotteImg from "../assets/images/recettes/jus carote orange.jpg";
+// import laitAvoineImg from "../assets/images/recette/lait d'avoine.jpg";
+// import mousseChocoImg from "../assets/images/recettes/mousse chocolat.jpg";
+// import patesChampiImg from "../assets/images/recettes/pates_champignons.jpg";
+// import smoothieFraiseBananeImg from "../assets/images/recettes/smoothie banane fraise.jpg";
+// import soupeConcombreImg from "../assets/images/recettes/soupe_concombre.jpg";
+// import tabouleImg from "../assets/images/recettes/taboule.jpg";
+// import tartePommeImg from "../assets/images/recettes/tarte aux pommes.jpg";
+// import patesPouletBroco from "../assets/images/recettes/pates broco poulet.jpg";
+// import lasagnesLegume from "../assets/images/recettes/lasagnes legumes.jpg";
+// import curryPoisChiche from "../assets/images/recettes/curry pois chiche.jpg";
 
 import aubergineMilanaiseImg from "../assets/images/recette/Aubergine à la milanaise et pâtes crème feta pistache.jpg";
 import aubergineFriteImg from "../assets/images/recette/Aubergine Frits à la coréenne.jpg";
@@ -51,18 +51,18 @@ import smoothiePomme from "../assets/images/recette/Smoothie pomme.png";
 
 
 const recettes = [
-  {
-    id: 1,
-    image: saladeImg,
-    titre: "Salade veggie rapide",
-    duree: "15 min",
-    accroche: "Une salade fraîche et croquante pour les midis pressés.",
-    tags: ["végétarien", "rapide"],
-    type: "entrée",
-    histoire: "Quand j’étais étudiante, je rentrais le midi chez moi en courant. Il me fallait un plat prêt en 15 minutes, et c’est comme ça qu’est née cette salade veggie croquante...",
-    ingredients: ["1 concombre", "2 tomates", "100g de quinoa cuit", "1 c.à.s d’huile d’olive", "Jus de citron", "Sel, poivre"],
-    instructions: `1. Couper les légumes en petits morceaux.\n2. Mélanger avec le quinoa.\n3. Ajouter l’huile, le citron, le sel et le poivre.\n4. Servir frais.`
-  },
+  // {
+  //   id: 1,
+  //   image: saladeImg,
+  //   titre: "Salade veggie rapide",
+  //   duree: "15 min",
+  //   accroche: "Une salade fraîche et croquante pour les midis pressés.",
+  //   tags: ["végétarien", "rapide"],
+  //   type: "entrée",
+  //   histoire: "Quand j’étais étudiante, je rentrais le midi chez moi en courant. Il me fallait un plat prêt en 15 minutes, et c’est comme ça qu’est née cette salade veggie croquante...",
+  //   ingredients: ["1 concombre", "2 tomates", "100g de quinoa cuit", "1 c.à.s d’huile d’olive", "Jus de citron", "Sel, poivre"],
+  //   instructions: `1. Couper les légumes en petits morceaux.\n2. Mélanger avec le quinoa.\n3. Ajouter l’huile, le citron, le sel et le poivre.\n4. Servir frais.`
+  // },
   {
     id: 44,
     image: saladeEstivalImg,
@@ -99,30 +99,30 @@ const recettes = [
     ingredients: ["1 pamplemousse", "1 orange", "1 c.à.s de miel", "Quelques glaçons"],
     instructions: `1. Presse le pamplemousse et l’orange.\n2. Mélange le jus avec le miel.\n3. Ajoute des glaçons et mixe le tout.\n4. Verse dans un verre et savoure !`
   },
-  {
-    id: 0,
-    image: smoothieFraiseBananeImg,
-    titre: "Smoothie banane-fraise",
-    duree: "5 min",
-    accroche: "Un boost d’énergie naturel et sucré.",
-    tags: ["boisson", "sucré", "vegan"],
-    type: "boisson",
-    histoire: "T’as un examen dans 10 minutes et zéro énergie ? Ce smoothie te donnera le coup de fouet dont tu as besoin.",
-    ingredients: ["1 banane", "100g de fraises", "200ml de lait d’amande", "1 c.à.s de sirop d’érable"],
-    instructions: `1. Coupe la banane et les fraises en morceaux.\n2. Mets tout dans un blender avec le lait d’amande et le sirop d’érable.\n3. Mixe jusqu’à obtenir une texture lisse.\n4. Bois directement ou emporte-le avec toi !`
-  },
-  {
-    id: 8,
-    image: laitAvoineImg,
-    titre: "Lait d’avoine maison",
-    duree: "10 min",
-    accroche: "Une alternative végétale simple à faire soi-même.",
-    tags: ["boisson", "sans lactose"],
-    type: "boisson",
-    histoire: "T’as plus de lait pour tes céréales ? Pas de panique, ce lait d’avoine maison est là pour te sauver.",
-    ingredients: ["50g de flocons d’avoine", "500ml d’eau", "1 c.à.s de sirop d’agave", "1 pincée de sel"],
-    instructions: `1. Mets les flocons d’avoine et l’eau dans un blender.\n2. Mixe pendant 1 minute.\n3. Filtre le mélange avec une passoire fine ou un torchon propre.\n4. Ajoute le sirop d’agave et le sel, mélange bien.`
-  },
+  // {
+  //   id: 0,
+  //   image: smoothieFraiseBananeImg,
+  //   titre: "Smoothie banane-fraise",
+  //   duree: "5 min",
+  //   accroche: "Un boost d’énergie naturel et sucré.",
+  //   tags: ["boisson", "sucré", "vegan"],
+  //   type: "boisson",
+  //   histoire: "T’as un examen dans 10 minutes et zéro énergie ? Ce smoothie te donnera le coup de fouet dont tu as besoin.",
+  //   ingredients: ["1 banane", "100g de fraises", "200ml de lait d’amande", "1 c.à.s de sirop d’érable"],
+  //   instructions: `1. Coupe la banane et les fraises en morceaux.\n2. Mets tout dans un blender avec le lait d’amande et le sirop d’érable.\n3. Mixe jusqu’à obtenir une texture lisse.\n4. Bois directement ou emporte-le avec toi !`
+  // },
+  // {
+  //   id: 8,
+  //   image: laitAvoineImg,
+  //   titre: "Lait d’avoine maison",
+  //   duree: "10 min",
+  //   accroche: "Une alternative végétale simple à faire soi-même.",
+  //   tags: ["boisson", "sans lactose"],
+  //   type: "boisson",
+  //   histoire: "T’as plus de lait pour tes céréales ? Pas de panique, ce lait d’avoine maison est là pour te sauver.",
+  //   ingredients: ["50g de flocons d’avoine", "500ml d’eau", "1 c.à.s de sirop d’agave", "1 pincée de sel"],
+  //   instructions: `1. Mets les flocons d’avoine et l’eau dans un blender.\n2. Mixe pendant 1 minute.\n3. Filtre le mélange avec une passoire fine ou un torchon propre.\n4. Ajoute le sirop d’agave et le sel, mélange bien.`
+  // },
   {
     id: 9,
     image: smoothiePomme,
@@ -135,55 +135,55 @@ const recettes = [
     ingredients: ["1 pomme", "200ml de jus de pomme", "1 yaourt nature", "1 c.à.s de miel"],
     instructions: `1. Épluche et coupe la pomme en morceaux.\n2. Mets tous les ingrédients dans un blender.\n3. Mixe jusqu’à obtenir une texture lisse.\n4. Verse dans un verre et profite !`
   },
-  {
-    id: 10,
-    image: mousseChocoImg,
-    titre: "Mousse au chocolat vegan",
-    duree: "15 min",
-    accroche: "Crémeuse et intense, sans œufs ni lait.",
-    tags: ["dessert", "vegan", "rapide"],
-    type: "dessert",
-    histoire: "Envie de chocolat mais pas de beurre ni d’œufs dans le frigo ? Cette mousse vegan est là pour toi.",
-    ingredients: ["200g de chocolat noir", "150ml de lait de coco", "1 c.à.s de sucre de coco"],
-    instructions: `1. Fais fondre le chocolat au bain-marie.\n2. Mélange avec le lait de coco et le sucre.\n3. Verse dans des ramequins et laisse refroidir au frigo pendant 2h.\n4. Déguste avec une cuillère et un grand sourire !`
-  },
-  {
-    id: 11,
-    image: tartePommeImg,
-    titre: "Tarte aux pommes légère",
-    duree: "45 min",
-    accroche: "Un dessert fruité et peu sucré.",
-    tags: ["dessert", "sans sucre"],
-    type: "dessert",
-    histoire: "T’as envie d’un dessert mais tu veux éviter le sucre ? Cette tarte aux pommes est parfaite pour toi.",
-    ingredients: ["1 pâte brisée", "3 pommes", "1 c.à.s de compote de pommes", "1 c.à.c de cannelle"],
-    instructions: `1. Étale la pâte dans un moule à tarte.\n2. Tartine la compote sur la pâte.\n3. Coupe les pommes en fines tranches et dispose-les sur la compote.\n4. Saupoudre de cannelle et enfourne à 180°C pendant 30 minutes.`
-  },
-  {
-    id: 12,
-    image: patesPouletBroco,
-    titre: "Pâtes au poulet et brocolis",
-    duree: "30 min",
-    accroche: "Un plat riche en protéines et glucides pour soutenir ta prise de masse.",
-    tags: ["prise de masse", "rapide"],
-    type: "plat",
-    histoire: "T’as décidé de te mettre à la muscu ? Ces pâtes au poulet et brocolis sont ton nouveau meilleur ami.",
-    ingredients: ["200g de pâtes", "1 filet de poulet", "100g de brocolis", "1 c.à.s de crème fraîche", "Sel, poivre"],
-    instructions: `1. Fais cuire les pâtes et les brocolis dans de l’eau bouillante.\n2. Fais revenir le poulet coupé en morceaux dans une poêle.\n3. Mélange les pâtes, les brocolis et le poulet avec la crème fraîche.\n4. Assaisonne et sers chaud.`
-  },
+  // {
+  //   id: 10,
+  //   image: mousseChocoImg,
+  //   titre: "Mousse au chocolat vegan",
+  //   duree: "15 min",
+  //   accroche: "Crémeuse et intense, sans œufs ni lait.",
+  //   tags: ["dessert", "vegan", "rapide"],
+  //   type: "dessert",
+  //   histoire: "Envie de chocolat mais pas de beurre ni d’œufs dans le frigo ? Cette mousse vegan est là pour toi.",
+  //   ingredients: ["200g de chocolat noir", "150ml de lait de coco", "1 c.à.s de sucre de coco"],
+  //   instructions: `1. Fais fondre le chocolat au bain-marie.\n2. Mélange avec le lait de coco et le sucre.\n3. Verse dans des ramequins et laisse refroidir au frigo pendant 2h.\n4. Déguste avec une cuillère et un grand sourire !`
+  // },
+  // {
+  //   id: 11,
+  //   image: tartePommeImg,
+  //   titre: "Tarte aux pommes légère",
+  //   duree: "45 min",
+  //   accroche: "Un dessert fruité et peu sucré.",
+  //   tags: ["dessert", "sans sucre"],
+  //   type: "dessert",
+  //   histoire: "T’as envie d’un dessert mais tu veux éviter le sucre ? Cette tarte aux pommes est parfaite pour toi.",
+  //   ingredients: ["1 pâte brisée", "3 pommes", "1 c.à.s de compote de pommes", "1 c.à.c de cannelle"],
+  //   instructions: `1. Étale la pâte dans un moule à tarte.\n2. Tartine la compote sur la pâte.\n3. Coupe les pommes en fines tranches et dispose-les sur la compote.\n4. Saupoudre de cannelle et enfourne à 180°C pendant 30 minutes.`
+  // },
+  // {
+  //   id: 12,
+  //   image: patesPouletBroco,
+  //   titre: "Pâtes au poulet et brocolis",
+  //   duree: "30 min",
+  //   accroche: "Un plat riche en protéines et glucides pour soutenir ta prise de masse.",
+  //   tags: ["prise de masse", "rapide"],
+  //   type: "plat",
+  //   histoire: "T’as décidé de te mettre à la muscu ? Ces pâtes au poulet et brocolis sont ton nouveau meilleur ami.",
+  //   ingredients: ["200g de pâtes", "1 filet de poulet", "100g de brocolis", "1 c.à.s de crème fraîche", "Sel, poivre"],
+  //   instructions: `1. Fais cuire les pâtes et les brocolis dans de l’eau bouillante.\n2. Fais revenir le poulet coupé en morceaux dans une poêle.\n3. Mélange les pâtes, les brocolis et le poulet avec la crème fraîche.\n4. Assaisonne et sers chaud.`
+  // },
 
-  {
-    id: 14,
-    image: curryPoisChiche,
-    titre: "Curry de pois chiches",
-    duree: "35 min",
-    accroche: "Un plat épicé et nourrissant à base de légumineuses.",
-    tags: ["vegan", "sans gluten"],
-    type: "plat",
-    histoire: "T’as envie de voyager sans bouger de ton appart ? Ce curry de pois chiches te transporte direct en Inde, sans exploser ton budget.",
-    ingredients: ["200g de pois chiches cuits", "1 oignon", "2 tomates", "200ml de lait de coco", "1 c.à.s de curry en poudre", "1 c.à.s d’huile d’olive", "Sel, poivre"],
-    instructions: `1. Émince l’oignon et fais-le revenir dans l’huile d’olive.\n2. Ajoute les tomates coupées en dés et laisse mijoter 5 minutes.\n3. Incorpore les pois chiches, le curry et le lait de coco.\n4. Laisse mijoter 15 minutes, assaisonne et sers avec du riz.`
-  },
+  // {
+  //   id: 14,
+  //   image: curryPoisChiche,
+  //   titre: "Curry de pois chiches",
+  //   duree: "35 min",
+  //   accroche: "Un plat épicé et nourrissant à base de légumineuses.",
+  //   tags: ["vegan", "sans gluten"],
+  //   type: "plat",
+  //   histoire: "T’as envie de voyager sans bouger de ton appart ? Ce curry de pois chiches te transporte direct en Inde, sans exploser ton budget.",
+  //   ingredients: ["200g de pois chiches cuits", "1 oignon", "2 tomates", "200ml de lait de coco", "1 c.à.s de curry en poudre", "1 c.à.s d’huile d’olive", "Sel, poivre"],
+  //   instructions: `1. Émince l’oignon et fais-le revenir dans l’huile d’olive.\n2. Ajoute les tomates coupées en dés et laisse mijoter 5 minutes.\n3. Incorpore les pois chiches, le curry et le lait de coco.\n4. Laisse mijoter 15 minutes, assaisonne et sers avec du riz.`
+  // },
   {
     id: 15,
     image: aubergineMilanaiseImg,
