@@ -18,7 +18,7 @@ type Tendance = {
     comments: Comment[];
 };
 
-const tendances: Tendance[] = [
+export const tendances: Tendance[] = [
     {
         id: 1,
         image: imgNature1,
@@ -159,21 +159,37 @@ const Tendances: React.FC = () => {
         Object.keys(grouped).forEach((categorie) => {
             const el = document.getElementById(`grid-${categorie}`);
             if (el) {
-                newState[categorie] = {
+                const currentState = scrollState[categorie];
+                const newScrollState = {
                     canScrollLeft: el.scrollLeft > 0,
                     canScrollRight: el.scrollLeft + el.clientWidth < el.scrollWidth,
                 };
+                
+                if (!currentState || 
+                    currentState.canScrollLeft !== newScrollState.canScrollLeft || 
+                    currentState.canScrollRight !== newScrollState.canScrollRight) {
+                    newState[categorie] = newScrollState;
+                } else {
+                    newState[categorie] = currentState;
+                }
             }
         });
-        setScrollState(newState);
+        
+        if (Object.keys(newState).length > 0) {
+            setScrollState(newState);
+        }
     };
 
     useEffect(() => {
         updateScrollState();
-        window.addEventListener("resize", updateScrollState);
-
-        return () => window.removeEventListener("resize", updateScrollState);
-    }, [grouped]);
+        
+        const handleResize = () => {
+            requestAnimationFrame(updateScrollState);
+        };
+        
+        window.addEventListener("resize", handleResize);
+        return () => window.removeEventListener("resize", handleResize);
+    }, []);
 
     useEffect(() => {
         const listeners: (() => void)[] = [];
@@ -181,7 +197,9 @@ const Tendances: React.FC = () => {
         Object.keys(grouped).forEach((categorie) => {
             const el = document.getElementById(`grid-${categorie}`);
             if (el) {
-                const onScroll = () => updateScrollState();
+                const onScroll = () => {
+                    requestAnimationFrame(updateScrollState);
+                };
                 el.addEventListener("scroll", onScroll);
                 listeners.push(() => el.removeEventListener("scroll", onScroll));
             }

@@ -5,6 +5,8 @@ import recettesImg from "../assets/images/bannieres/recettes.png";
 import droguerieImg from "../assets/images/bannieres/droguerie.png";
 import cosmetiqueImg from "../assets/images/bannieres/cosmetique.png";
 import { Link } from "react-router-dom";
+import TrendCard from "../components/TrendCard";
+import { tendances } from "./Tendances";
 
 const Home: React.FC = () => {
 
@@ -46,6 +48,17 @@ const Home: React.FC = () => {
           <img src={cosmetiqueImg} alt="Cosmétiques" />
           <span>Cosmétiques</span>
         </Link>
+      </div>
+
+      <div className="home-trends-section">
+        <h2>Articles Tendances</h2>
+        <div className="home-trends-grid">
+          {tendances.map((tendance) => (
+            <Link key={tendance.id} to="/tendances">
+              <TrendCard {...tendance} />
+            </Link>
+          ))}
+        </div>
       </div>
     </div>
   );

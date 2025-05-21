@@ -149,3 +149,41 @@ p {
 .hero {
   background-attachment: fixed;
 }
+
+.home-trends-section {
+  margin-top: 80px;
+  padding: 0 20px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.home-trends-section h2 {
+  font-family: "Lora", serif;
+  font-size: 2em;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.home-trends-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.home-trends-grid a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.home-trends-grid > a > div {
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home-trends-grid > a > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
