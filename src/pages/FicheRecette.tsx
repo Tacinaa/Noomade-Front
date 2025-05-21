@@ -3,6 +3,7 @@ import { useParams, Link } from "react-router-dom";
 import recettes from "../data/recettesData";
 import RecipeCard from "../components/RecipeCard";
 import "../styles/ficheRecette.css";
+import { FaClock } from "react-icons/fa";
 
 const FicheRecette: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -34,7 +35,9 @@ const suggestions = getSuggestions();
       <Link to="/alimentaire" className="fiche-retour">← Retour aux recettes</Link>
       <h2 className="fiche-titre">{recette.titre}</h2>
       <img src={recette.image} alt={recette.titre} className="fiche-image" />
-      <p className="fiche-duree"><strong>Durée :</strong> {recette.duree}</p>
+      <p className="fiche-duree">
+        <FaClock className="icon-clock" /> {recette.duree}
+    </p>
 
       <div className="fiche-tags">
         {recette.tags.map((tag, index) => (
@@ -59,11 +62,14 @@ const suggestions = getSuggestions();
       {suggestions.length > 0 && (
         <>
           <h3 className="fiche-suggestions-title">Tu pourrais aussi aimer :</h3>
-          <div className="fiche-suggestions">
-            {suggestions.map(s => (
-              <RecipeCard key={s.id} {...s} />
-            ))}
-          </div>
+          <div className="fiche-suggestions-wrapper">
+            <div className="fiche-suggestions">
+                {suggestions.map(s => (
+                <RecipeCard key={s.id} {...s} />
+                ))}
+            </div>
+        </div>
+
         </>
       )}
     </div>
