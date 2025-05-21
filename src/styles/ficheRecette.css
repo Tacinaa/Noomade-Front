@@ -14,11 +14,11 @@
 }
 
 .fiche-image {
+  max-height: 300px;
   width: 100%;
-  height: auto;
+  object-fit: cover;
   border-radius: 12px;
   margin-bottom: 20px;
-  object-fit: cover;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
@@ -61,4 +61,48 @@
 .fiche-retour:hover {
   color: #5f7153;
   text-decoration: underline;
+}
+
+.fiche-suggestions {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.fiche-suggestions-title {
+  font-family: "Lora", serif;
+  font-size: 1.4rem;
+  margin-top: 40px;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #535d4a;
+}
+
+.fiche-section-title {
+  font-family: "Lora", serif;
+  font-size: 1.3rem;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: #535d4a;
+}
+
+.fiche-ingredients {
+  padding-left: 20px;
+  list-style-type: disc;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.fiche-instructions {
+  white-space: pre-line;
+  line-height: 1.6;
+  color: #444;
+}
+
+@media (max-width: 600px) {
+  .fiche-image {
+    max-height: 200px;
+  }
 }

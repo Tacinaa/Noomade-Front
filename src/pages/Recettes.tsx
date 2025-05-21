@@ -11,6 +11,9 @@ type Recette = {
   accroche: string;
   tags: string[];
   type: string;
+  histoire:string;
+  ingredients: string[];
+  instructions: string;
 };
 
 const groupByType = (recettes: Recette[]) => {
