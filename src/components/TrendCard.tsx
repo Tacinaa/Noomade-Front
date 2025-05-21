@@ -13,7 +13,7 @@ type TrendCardProps = {
     comments: Comment[];
 };
 
-const TrendCard: React.FC<TrendCardProps> = ({ id, image, titre, date, description, categorie, comments: initialComments }) => {
+const TrendCard: React.FC<TrendCardProps> = ({ image, titre, date, description, categorie, comments: initialComments }) => {
     const [isModalOpen, setIsModalOpen] = useState(false);
     const [comments, setComments] = useState<Comment[]>(initialComments);
 
