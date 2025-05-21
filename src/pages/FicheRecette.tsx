@@ -4,6 +4,7 @@ import recettes from "../data/recettesData";
 import RecipeCard from "../components/RecipeCard";
 import "../styles/ficheRecette.css";
 import { FaClock } from "react-icons/fa";
+import StarRating from "../components/StarRating";
 
 const FicheRecette: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -38,6 +39,7 @@ const suggestions = getSuggestions();
       <p className="fiche-duree">
         <FaClock className="icon-clock" /> {recette.duree}
     </p>
+    <StarRating note={recette.note ?? 0}/>
 
       <div className="fiche-tags">
         {recette.tags.map((tag, index) => (

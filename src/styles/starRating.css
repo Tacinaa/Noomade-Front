@@ -1,0 +1,17 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+  color: #c2754d; /* orange doux */
+}
+
+.star {
+  margin-right: 4px;
+}
+
+.note-value {
+  margin-left: 8px;
+  font-size: 0.9rem;
+  color: #777;
+}

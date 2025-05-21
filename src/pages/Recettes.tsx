@@ -14,6 +14,7 @@ type Recette = {
   histoire: string;
   ingredients: string[];
   instructions: string;
+  note: number;
 };
 
 const desiredOrder = ["plat", "entrée", "dessert", "boisson"];
