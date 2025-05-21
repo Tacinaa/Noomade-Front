@@ -7,7 +7,7 @@ type RecipeCardProps = {
   id: number;
   image: string;
   titre: string;
-  durée: string;
+  duree: string;
   accroche: string;
   tags: string[];
 };
@@ -16,7 +16,7 @@ const RecipeCard: React.FC<RecipeCardProps> = ({
   id,
   image,
   titre,
-  durée,
+  duree,
   accroche,
   tags,
 }) => {
@@ -25,7 +25,7 @@ const RecipeCard: React.FC<RecipeCardProps> = ({
       <img src={image} alt={titre} className="recipe-image" />
       <div className="recipe-content">
         <h3 className="recipe-title">{titre}</h3>
-        <p className="recipe-time">{durée}</p>
+        <p className="recipe-time">{duree}</p>
         <p className="recipe-accroche">{accroche}</p>
         <div className="recipe-tags">
         {tags.map((tag, index) => (

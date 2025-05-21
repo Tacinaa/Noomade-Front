@@ -1,0 +1,64 @@
+.fiche-recette-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Montserrat", sans-serif;
+  color: #535d4a;
+}
+
+.fiche-titre {
+  font-family: "Lora", serif;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.fiche-image {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.fiche-duree {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.fiche-accroche {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.fiche-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.fiche-tag {
+  background-color: #d1bfa3;
+  color: #535d4a;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: lowercase;
+}
+
+.fiche-retour {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #7e9167;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.fiche-retour:hover {
+  color: #5f7153;
+  text-decoration: underline;
+}

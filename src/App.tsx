@@ -7,6 +7,7 @@ import Tendances from "./pages/Tendances";
 import Recettes from "./pages/Recettes";
 import "./styles/header.css";
 import "./styles/app.css"; 
+import FicheRecette from "./pages/FicheRecette";
 const App: React.FC = () => {
   return (
     <Router>
@@ -18,6 +19,7 @@ const App: React.FC = () => {
             <Route path="/" element={<Home />} />
             <Route path="/tendances" element={<Tendances />} />
             <Route path="/alimentaire" element={<Recettes />} />
+            <Route path="/recette/:id" element={<FicheRecette/>} />
           </Routes>
         </main>
 

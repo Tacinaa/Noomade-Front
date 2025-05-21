@@ -1,0 +1,45 @@
+import React from "react";
+import { useParams, Link } from "react-router-dom";
+import recettes from "../data/recettesData";
+import RecipeCard from "../components/RecipeCard";
+import "../styles/ficheRecette.css";
+
+const FicheRecette: React.FC = () => {
+  const { id } = useParams<{ id: string }>();
+  const recette = recettes.find(r => r.id === Number(id));
+
+  if (!recette) {
+    return <div className="fiche-recette-container">Recette introuvable.</div>;
+  }
+
+  const suggestions = recettes.filter(r => r.type === recette.type && r.id !== recette.id).slice(0, 3);
+
+  return (
+    <div className="fiche-recette-container">
+      <Link to="/alimentaire" className="fiche-retour">← Retour aux recettes</Link>
+      <h2 className="fiche-titre">{recette.titre}</h2>
+      <img src={recette.image} alt={recette.titre} className="fiche-image" />
+      <p className="fiche-duree"><strong>Durée :</strong> {recette.duree}</p>
+      <p className="fiche-accroche">{recette.accroche}</p>
+
+      <div className="fiche-tags">
+        {recette.tags.map((tag, index) => (
+          <span key={index} className="fiche-tag">{tag}</span>
+        ))}
+      </div>
+
+      {suggestions.length > 0 && (
+        <>
+          <h3 className="fiche-suggestions-title">Tu pourrais aussi aimer :</h3>
+          <div className="fiche-suggestions">
+            {suggestions.map(s => (
+              <RecipeCard key={s.id} {...s} />
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  );
+};
+
+export default FicheRecette;
