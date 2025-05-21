@@ -54,7 +54,7 @@ const Home: React.FC = () => {
         <h2>Articles récents</h2>
         <div className="home-trends-grid">
           {tendances.map((tendance) => (
-            <Link key={tendance.id} to="/articles">
+            <Link key={tendance.id} to={`/articles?article=${tendance.id}`}>
               <TrendCard {...tendance} />
             </Link>
           ))}

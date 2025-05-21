@@ -11,11 +11,28 @@ type TrendCardProps = {
     description: string;
     categorie: string;
     comments: Comment[];
+    onClick?: () => void;
 };
 
-const TrendCard: React.FC<TrendCardProps> = ({ image, titre, date, description, categorie, comments: initialComments }) => {
+const TrendCard: React.FC<TrendCardProps> = ({ 
+    image, 
+    titre, 
+    date, 
+    description, 
+    categorie, 
+    comments: initialComments,
+    onClick 
+}) => {
     const [isModalOpen, setIsModalOpen] = useState(false);
     const [comments, setComments] = useState<Comment[]>(initialComments);
+
+    const handleClick = () => {
+        if (onClick) {
+            onClick();
+        } else {
+            setIsModalOpen(true);
+        }
+    };
 
     const handleAddComment = (newComment: Omit<Comment, 'id' | 'date'>) => {
         const comment: Comment = {
@@ -32,7 +49,7 @@ const TrendCard: React.FC<TrendCardProps> = ({ image, titre, date, description, 
 
     return (
         <>
-            <div className="trend-card" onClick={() => setIsModalOpen(true)}>
+            <div className="trend-card" onClick={handleClick}>
                 <div className="trend-card-image">
                     <img src={image} alt={titre} />
                 </div>
@@ -44,19 +61,21 @@ const TrendCard: React.FC<TrendCardProps> = ({ image, titre, date, description, 
                 </div>
             </div>
 
-            <Modal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}>
-                <div className="modal-article">
-                    <img src={image} alt={titre} className="modal-article-image" />
-                    <span className="modal-article-category">{categorie}</span>
-                    <h2 className="modal-article-title">{titre}</h2>
-                    <p className="modal-article-date">{date}</p>
-                    <p className="modal-article-description">{description}</p>
-                    <CommentSection 
-                        comments={comments}
-                        onAddComment={handleAddComment}
-                    />
-                </div>
-            </Modal>
+            {!onClick && (
+                <Modal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}>
+                    <div className="modal-article">
+                        <img src={image} alt={titre} className="modal-article-image" />
+                        <span className="modal-article-category">{categorie}</span>
+                        <h2 className="modal-article-title">{titre}</h2>
+                        <p className="modal-article-date">{date}</p>
+                        <p className="modal-article-description">{description}</p>
+                        <CommentSection 
+                            comments={comments}
+                            onAddComment={handleAddComment}
+                        />
+                    </div>
+                </Modal>
+            )}
         </>
     );
 };
