@@ -12,7 +12,22 @@ const FicheRecette: React.FC = () => {
     return <div className="fiche-recette-container">Recette introuvable.</div>;
   }
 
-  const suggestions = recettes.filter(r => r.type === recette.type && r.id !== recette.id).slice(0, 3);
+  const getSuggestions = () => {
+  const otherRecettes = recettes.filter(r => r.id !== recette.id);
+
+  const scored = otherRecettes.map(r => {
+    const commonTags = r.tags.filter(tag => recette.tags.includes(tag)).length;
+    return { ...r, score: commonTags };
+  });
+
+  const sorted = scored
+    .sort(() => Math.random() - 0.5)
+    .sort((a, b) => b.score - a.score);
+
+  return sorted.slice(0, 4);
+};
+
+const suggestions = getSuggestions();
 
   return (
     <div className="fiche-recette-container">
@@ -20,13 +35,26 @@ const FicheRecette: React.FC = () => {
       <h2 className="fiche-titre">{recette.titre}</h2>
       <img src={recette.image} alt={recette.titre} className="fiche-image" />
       <p className="fiche-duree"><strong>Durée :</strong> {recette.duree}</p>
-      <p className="fiche-accroche">{recette.accroche}</p>
 
       <div className="fiche-tags">
         {recette.tags.map((tag, index) => (
           <span key={index} className="fiche-tag">{tag}</span>
         ))}
       </div>
+
+      <h3 className="fiche-section-title">{recette.accroche}</h3>
+      <p className="fiche-histoire">{recette.histoire}</p>
+
+      <h3 className="fiche-section-title">Ingrédients</h3>
+      <ul className="fiche-ingredients">
+        {recette.ingredients.map((item, index) => (
+          <li key={index}>{item}</li>
+        ))}
+      </ul>
+
+      <h3 className="fiche-section-title">Préparation</h3>
+      <p className="fiche-instructions">{recette.instructions}</p>
+      <br/>
 
       {suggestions.length > 0 && (
         <>

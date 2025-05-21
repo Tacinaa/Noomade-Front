@@ -42,7 +42,7 @@ import quicheLoraineImg from "../assets/images/recette/quiche loraine.jpg";
 import cackeChorizoImg from "../assets/images/recette/cake chorizo.jpg";
 import cookieGeantImg from "../assets/images/recette/cookie géant.jpg";
 import bananeFlambeImg from "../assets/images/recette/banane flambé.jpg";
-import omelleteGourmandeImg from "../assets/images/recette/omellete gourmande.jpg"; 
+import omelleteGourmandeImg from "../assets/images/recette/omellete gourmande.jpg";
 import saladeTomateLardonMozzaImg from "../assets/images/recette/salade tomate lardon mozarella.jpg";
 import smoothiePamplemousseImg from "../assets/images/recette/Smoothie pamplemouse.jpeg";
 import smoothieFraiseImg from "../assets/images/recette/Smoothie fraise.png";
@@ -52,50 +52,17 @@ import smoothiePomme from "../assets/images/recette/Smoothie pomme.png";
 
 const recettes = [
   {
-    id:44,
+    id: 44,
     image: saladeEstivalImg,
     titre: "Salade estivale",
     duree: "15 min",
     accroche: "Une salade fraîche et colorée pour l'été.",
     tags: ["végétarien", "rapide"],
     type: "entrée",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
-  // {
-  //   id: 2,
-  //   image: tabouleImg,
-  //   titre: "Taboulé de quinoa",
-  //   duree: "20 min",
-  //   accroche: "Un taboulé frais, riche en protéines végétales.",
-  //   tags: ["vegan", "sans gluten"],
-  //   type: "entrée",
-  // },
-  // {
-  //   id: 3,
-  //   image: soupeConcombreImg,
-  //   titre: "Soupe froide de concombre",
-  //   duree: "10 min",
-  //   accroche: "Idéal pour l’été, léger et désaltérant.",
-  //   tags: ["rapide", "léger"],
-  //   type: "entrée",
-  // },
-  // {
-  //   id: 4,
-  //   image: gratinPatateDouceImg,
-  //   titre: "Gratin de patates douces",
-  //   duree: "40 min",
-  //   accroche: "Un plat réconfortant et simple à préparer.",
-  //   tags: ["healthy", "sans gluten"],
-  //   type: "plat",
-  // },
-  // {
-  //   id: 5,
-  //   image: patesChampiImg,
-  //   titre: "Pâtes aux champignons",
-  //   duree: "25 min",
-  //   accroche: "Une recette crémeuse et savoureuse.",
-  //   tags: ["végétarien"],
-  //   type: "plat",
-  // },
   {
     id: 6,
     image: rizSauteImg,
@@ -104,15 +71,20 @@ const recettes = [
     accroche: "Un classique asiatique revisité en version healthy.",
     tags: ["vegan", "rapide"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
-    id:7,
+    id: 7,
     image: smoothiePamplemousseImg,
     titre: "Smoothie pamplemousse",
     duree: "8 min",
     accroche: "Un smoothie frais et vitaminé.",
     tags: ["boisson", "rapide"],
-    type: "boisson",
+    type: "boisson", histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 0,
@@ -122,6 +94,9 @@ const recettes = [
     accroche: "Un boost d’énergie naturel et sucré.",
     tags: ["boisson", "sucré", "vegan"],
     type: "boisson",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 8,
@@ -131,6 +106,9 @@ const recettes = [
     accroche: "Une alternative végétale simple à faire soi-même.",
     tags: ["boisson", "sans lactose"],
     type: "boisson",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 9,
@@ -140,6 +118,9 @@ const recettes = [
     accroche: "Un smoothie frais et fruité.",
     tags: ["boisson", "rapide", "frais"],
     type: "boisson",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 10,
@@ -149,6 +130,9 @@ const recettes = [
     accroche: "Crémeuse et intense, sans œufs ni lait.",
     tags: ["dessert", "vegan", "rapide"],
     type: "dessert",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 11,
@@ -158,6 +142,9 @@ const recettes = [
     accroche: "Un dessert fruité et peu sucré.",
     tags: ["dessert", "sans sucre"],
     type: "dessert",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 12,
@@ -167,6 +154,9 @@ const recettes = [
     accroche: "Un plat riche en protéines et glucides pour soutenir ta prise de masse.",
     tags: ["prise de masse", "rapide"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   // {
   //   id: 13,
@@ -185,6 +175,9 @@ const recettes = [
     accroche: "Un plat épicé et nourrissant à base de légumineuses.",
     tags: ["vegan", "sans gluten"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   }
 
   ,
@@ -196,6 +189,9 @@ const recettes = [
     accroche: "Une recette gourmande et réconfortante.",
     tags: ["végétarien", "confort food"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 16,
@@ -205,6 +201,9 @@ const recettes = [
     accroche: "Une recette croustillante et savoureuse.",
     tags: ["végétarien", "rapide"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 17,
@@ -214,6 +213,9 @@ const recettes = [
     accroche: "Un burger veggie savoureux et original.",
     tags: ["végétarien", "rapide"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 18,
@@ -223,6 +225,9 @@ const recettes = [
     accroche: "Un plat épicé et réconfortant.",
     tags: ["rapide", "confort food"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 19,
@@ -232,6 +237,9 @@ const recettes = [
     accroche: "Un plat épicé et nourrissant à base de légumineuses.",
     tags: ["vegan", "sans gluten"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 20,
@@ -241,6 +249,9 @@ const recettes = [
     accroche: "Un apéritif croustillant et savoureux.",
     tags: ["végétarien", "rapide"],
     type: "entrée",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 21,
@@ -250,6 +261,9 @@ const recettes = [
     accroche: "Un plat rapide et savoureux.",
     tags: ["végétarien", "rapide"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 22,
@@ -259,6 +273,9 @@ const recettes = [
     accroche: "Un plat ludique et savoureux.",
     tags: ["végétarien", "rapide"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 23,
@@ -268,6 +285,9 @@ const recettes = [
     accroche: "Un plat ludique et savoureux.",
     tags: ["rapide", "confort food"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 24,
@@ -277,6 +297,9 @@ const recettes = [
     accroche: "Un plat savoureux et équilibré.",
     tags: ["rapide", "confort food"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 25,
@@ -286,6 +309,9 @@ const recettes = [
     accroche: "Une pizza maison savoureuse et gourmande.",
     tags: ["rapide", "confort food"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 26,
@@ -295,6 +321,9 @@ const recettes = [
     accroche: "Un plat frais et équilibré.",
     tags: ["rapide", "confort food"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 27,
@@ -304,6 +333,9 @@ const recettes = [
     accroche: "Un plat crémeux et savoureux.",
     tags: ["rapide", "confort food"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 28,
@@ -313,6 +345,9 @@ const recettes = [
     accroche: "Un plat crémeux et savoureux.",
     tags: ["rapide", "confort food"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 29,
@@ -323,15 +358,21 @@ const recettes = [
       "Une salade fraîche et gourmande, parfaite pour l'été.",
     tags: ["végétarien", "rapide"],
     type: "entrée",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
-      id :30,
-      image : saladeBurrataTomateAvocatImg,
-      titre : 'Salade burrata, tomate, avocat, jambon cru',
-      duree : '15 min',
-      accroche : 'Une salade fraîche et gourmande.',
-      tags : ['végétarien', 'rapide'],
-      type : 'entrée',
+    id: 30,
+    image: saladeBurrataTomateAvocatImg,
+    titre: 'Salade burrata, tomate, avocat, jambon cru',
+    duree: '15 min',
+    accroche: 'Une salade fraîche et gourmande.',
+    tags: ['végétarien', 'rapide'],
+    type: 'entrée',
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 31,
@@ -341,6 +382,9 @@ const recettes = [
     accroche: "Une salade fraîche et colorée pour l'été.",
     tags: ["végétarien", "rapide"],
     type: "entrée",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 32,
@@ -350,6 +394,9 @@ const recettes = [
     accroche: "Un plat ludique et savoureux.",
     tags: ["rapide", "confort food"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 33,
@@ -359,99 +406,132 @@ const recettes = [
     accroche: "Un apéritif frais et savoureux.",
     tags: ["végétarien", "rapide"],
     type: "entrée",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
 
   {
-    id:34,
+    id: 34,
     image: bananaBreadImg,
     titre: "Banana bread",
     duree: "1h",
     accroche: "Un gâteau moelleux et savoureux.",
     tags: ["dessert", "confort food"],
     type: "dessert",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
-    id:35,
+    id: 35,
     image: painPerduImg,
     titre: "Pain perdu",
     duree: "10 min",
     accroche: "Un dessert réconfortant et gourmand.",
     tags: ["dessert", "confort food"],
     type: "dessert",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
-    id:36,
+    id: 36,
     image: tarteFraiseGlaceChocoImg,
     titre: "Tarte fraise glace choco",
     duree: "45 min",
     accroche: "Un dessert frais et gourmand.",
     tags: ["dessert", "confort food"],
     type: "dessert",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
-    id:37,
+    id: 37,
     image: cookieBownImg,
     titre: "Cookie bowl",
     duree: "3 min",
     accroche: "Un dessert hyper réconfortant et très rapide.",
     tags: ["dessert", "confort food", "rapide"],
     type: "dessert",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
-    id:38,
+    id: 38,
     image: quicheLoraineImg,
     titre: "Quiche loraine façon NooMade",
     duree: "1h",
     accroche: "Une quiche savoureuse et réconfortante.",
     tags: ["plat", "confort food"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
 
   {
-    id:39,
+    id: 39,
     image: cackeChorizoImg,
     titre: "Cake chorizo",
     duree: "1h",
     accroche: "Un cake salé savoureux et réconfortant.",
     tags: ["plat", "confort food"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
-    id:40,
+    id: 40,
     image: cookieGeantImg,
     titre: "Cookie géant",
     duree: "15 min",
     accroche: "Un énorme cookie moelleux et savoureux idéal pour la team NooMade.",
     tags: ["dessert", "confort food"],
     type: "dessert",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
 
   {
-    id:41,
+    id: 41,
     image: bananeFlambeImg,
     titre: "Banane flambée",
     duree: "10 min",
     accroche: "Un dessert rapide et savoureux.",
     tags: ["dessert", "rapide"],
     type: "dessert",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
-    id:42,
+    id: 42,
     image: omelleteGourmandeImg,
     titre: "Omelette gourmande fromagère",
     duree: "15 min",
     accroche: "Une omelette hyper savoureuse et plaisant aux amateurs de brie.",
     tags: ["plat", "confort food"],
     type: "plat",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
-    id:43,
+    id: 43,
     image: saladeTomateLardonMozzaImg,
     titre: "Salade tomate lardon mozzarella",
     duree: "15 min",
     accroche: "Une salade gourmande et savoureuse.",
     tags: ["entrée", "healthy"],
     type: "entrée",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
   {
     id: 44,
@@ -461,8 +541,11 @@ const recettes = [
     accroche: "Un smoothie frais et fruité.",
     tags: ["boisson", "rapide", "frais"],
     type: "boisson",
+    histoire: "",
+    ingredients: [""],
+    instructions: ``
   },
-  
+
 ];
 
 export default recettes;
