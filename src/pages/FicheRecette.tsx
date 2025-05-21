@@ -12,9 +12,22 @@ const FicheRecette: React.FC = () => {
     return <div className="fiche-recette-container">Recette introuvable.</div>;
   }
 
-  const suggestions = recettes
-    .filter(r => r.type === recette.type && r.id !== recette.id)
-    .slice(0, 4);
+  const getSuggestions = () => {
+  const otherRecettes = recettes.filter(r => r.id !== recette.id);
+
+  const scored = otherRecettes.map(r => {
+    const commonTags = r.tags.filter(tag => recette.tags.includes(tag)).length;
+    return { ...r, score: commonTags };
+  });
+
+  const sorted = scored
+    .sort(() => Math.random() - 0.5)
+    .sort((a, b) => b.score - a.score);
+
+  return sorted.slice(0, 4);
+};
+
+const suggestions = getSuggestions();
 
   return (
     <div className="fiche-recette-container">

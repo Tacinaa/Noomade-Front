@@ -66,9 +66,20 @@
 .fiche-suggestions {
   display: flex;
   gap: 20px;
-  flex-wrap: wrap;
-  justify-content: center;
-  margin-top: 20px;
+  overflow-x: auto;
+  padding: 10px 0;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.fiche-suggestions::-webkit-scrollbar {
+  display: none; 
+}
+
+.fiche-suggestions > * {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
 }
 
 .fiche-suggestions-title {
