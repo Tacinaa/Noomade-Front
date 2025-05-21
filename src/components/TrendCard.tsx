@@ -1,5 +1,7 @@
-import React from 'react';
+import React, { useState } from 'react';
 import '../styles/trendCard.css';
+import Modal from './Modal';
+import CommentSection, { Comment } from './CommentSection';
 
 type TrendCardProps = {
     id: number;
@@ -8,21 +10,54 @@ type TrendCardProps = {
     date: string;
     description: string;
     categorie: string;
+    comments: Comment[];
 };
 
-const TrendCard: React.FC<TrendCardProps> = ({ image, titre, date, description, categorie }) => {
+const TrendCard: React.FC<TrendCardProps> = ({ id, image, titre, date, description, categorie, comments: initialComments }) => {
+    const [isModalOpen, setIsModalOpen] = useState(false);
+    const [comments, setComments] = useState<Comment[]>(initialComments);
+
+    const handleAddComment = (newComment: Omit<Comment, 'id' | 'date'>) => {
+        const comment: Comment = {
+            id: comments.length + 1,
+            ...newComment,
+            date: new Date().toLocaleDateString('fr-FR', {
+                day: 'numeric',
+                month: 'long',
+                year: 'numeric'
+            })
+        };
+        setComments([...comments, comment]);
+    };
+
     return (
-        <div className="trend-card">
-            <div className="trend-card-image">
-                <img src={image} alt={titre} />
+        <>
+            <div className="trend-card" onClick={() => setIsModalOpen(true)}>
+                <div className="trend-card-image">
+                    <img src={image} alt={titre} />
+                </div>
+                <div className="trend-card-content">
+                    <span className="trend-card-category">{categorie}</span>
+                    <h3 className="trend-card-title">{titre}</h3>
+                    <p className="trend-card-date">{date}</p>
+                    <p className="trend-card-description">{description}</p>
+                </div>
             </div>
-            <div className="trend-card-content">
-                <span className="trend-card-category">{categorie}</span>
-                <h3 className="trend-card-title">{titre}</h3>
-                <p className="trend-card-date">{date}</p>
-                <p className="trend-card-description">{description}</p>
-            </div>
-        </div>
+
+            <Modal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}>
+                <div className="modal-article">
+                    <img src={image} alt={titre} className="modal-article-image" />
+                    <span className="modal-article-category">{categorie}</span>
+                    <h2 className="modal-article-title">{titre}</h2>
+                    <p className="modal-article-date">{date}</p>
+                    <p className="modal-article-description">{description}</p>
+                    <CommentSection 
+                        comments={comments}
+                        onAddComment={handleAddComment}
+                    />
+                </div>
+            </Modal>
+        </>
     );
 };
 
