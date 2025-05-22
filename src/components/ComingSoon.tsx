@@ -1,5 +1,5 @@
 import { FaHourglassHalf } from 'react-icons/fa';
-import '../styles/ComingSoon.css';
+import '../styles/comingSoon.css';
 
 const ComingSoon = () => {
   return (
