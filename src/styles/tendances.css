@@ -131,4 +131,86 @@
     font-family: "Montserrat", sans-serif;
     line-height: 1.6;
     white-space: pre-line;
+    margin-bottom: 30px;
+}
+
+/* Styles pour la section des commentaires dans la modal */
+.modal-content .comment-section {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.modal-content .comment-section-title {
+    font-family: "Lora", serif;
+    font-size: 1.5rem;
+    color: #535d4a;
+    margin-bottom: 20px;
+}
+
+.modal-content .comment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.modal-content .comment-input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.modal-content .comment-textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.modal-content .comment-submit {
+    background-color: #7e9167;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Montserrat", sans-serif;
+    align-self: flex-start;
+}
+
+.modal-content .comment-submit:hover {
+    background-color: #6a7b57;
+}
+
+.modal-content .comments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.modal-content .comment {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.modal-content .comment-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.modal-content .comment-author {
+    font-weight: bold;
+    color: #535d4a;
+}
+
+.modal-content .comment-date {
+    color: #666;
+    font-size: 0.9em;
+}
+
+.modal-content .comment-content {
+    color: #333;
+    line-height: 1.4;
 } 
