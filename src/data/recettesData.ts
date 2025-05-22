@@ -338,6 +338,19 @@ const recettes = [
   },
   {
     id: 24,
+    image: yaoutMagiqueImg,
+    titre: "Yaourt magique",
+    duree: "1 min",
+    accroche: "🍓 Le bol qui m’a ramené à la vie un lundi matin",
+    tags: ["budget moyen", "simple", "léger", "peu sucré"],
+    type: "dessert",
+    histoire: "Il était 8h12.\nMon réveil a sonné 4 fois. J’étais à deux doigts d’envoyer un mail à mon prof avec pour seul objet : “non.”\nPuis, j’ai vu un yaourt. Des fraises. Du chocolat noir.\nEt là, révélation : ce matin, j’allais me faire un bol digne d’un brunch Pinterest… dans ma cuisine de 9m².",
+    ingredients: ["1 yaourt (nature, grec, végétal… ce que t’as)", "Une poignée de muesli", "Quelques carrés de chocolat noir", "Des fraises (fraîches si t’as de la chance, surgelées sinon, ça passe)"],
+    instructions: `1. Verse le yaourt dans un bol. Respire. C’est le moment zen.\n2. Ajoute le muesli en pluie dramatique. Fais genre tu tournes une pub Bjorg.\n3. Dépose les fraises en mode esthétique (ou jette-les, on est pas là pour juger).\n4. Ajoute le chocolat noir : en petits morceaux, râpé, fondu, ou en gros carrés si t’as une matinée difficile.\n5. Regarde ton œuvre. Souris un peu. Puis mange.`,
+    note: 5,
+  },
+  {
+    id: 25,
     image: bananaBreadImg,
     titre: "Banana bread",
     duree: "1h",
@@ -347,19 +360,6 @@ const recettes = [
     histoire: "T’as des bananes trop mûres ? Ne les jette pas ! Transforme-les en un délicieux banana bread.",
     ingredients: ["3 bananes mûres", "200g de farine", "100g de sucre", "2 œufs", "1 sachet de levure", "50g de beurre fondu"],
     instructions: `1. Préchauffe le four à 180°C.\n2. Écrase les bananes dans un saladier.\n3. Ajoute les œufs, le sucre, le beurre fondu, la farine et la levure. Mélange bien.\n4. Verse la pâte dans un moule à cake.\n5. Enfourne pendant 45 minutes. Laisse refroidir avant de déguster.`,
-    note: 4.5,
-  },
-  {
-    id: 25,
-    image: painPerduImg,
-    titre: "Pain perdu",
-    duree: "10 min",
-    accroche: "Un dessert réconfortant et gourmand.",
-    tags: ["petit budget", "simple", "sucré"],
-    type: "dessert",
-    histoire: "T’as du pain rassis ? Pas de problème, transforme-le en un délicieux pain perdu en quelques minutes.",
-    ingredients: ["4 tranches de pain rassis", "2 œufs", "200ml de lait", "50g de sucre", "1 c.à.s de beurre"],
-    instructions: `1. Mélange les œufs, le lait et le sucre dans un bol.\n2. Trempe les tranches de pain dans le mélange.\n3. Fais chauffer le beurre dans une poêle et fais dorer les tranches de pain des deux côtés.\n4. Sers chaud avec du sucre ou du sirop d’érable.`,
     note: 4.5,
   },
   {
@@ -427,7 +427,7 @@ const recettes = [
     instructions: `1. Préchauffe le four à 180°C.\n2. Mélange le beurre fondu et le sucre.\n3. Ajoute l’œuf, puis la farine, la levure et les pépites de chocolat.\n4. Étale la pâte sur une plaque de cuisson en formant un grand cercle.\n5. Enfourne pendant 12 minutes.`,
     note: 4.5,
   },
-
+  
   {
     id: 31,
     image: bananeFlambeImg,
@@ -482,18 +482,17 @@ const recettes = [
   },
   {
     id: 35,
-    image: yaoutMagiqueImg,
-    titre: "Yaourt magique",
-    duree: "1 min",
-    accroche: "🍓 Le bol qui m’a ramené à la vie un lundi matin",
-    tags: ["budget moyen", "simple", "léger", "peu sucré"],
+    image: painPerduImg,
+    titre: "Pain perdu",
+    duree: "10 min",
+    accroche: "Un dessert réconfortant et gourmand.",
+    tags: ["petit budget", "simple", "sucré"],
     type: "dessert",
-    histoire: "Il était 8h12.\nMon réveil a sonné 4 fois. J’étais à deux doigts d’envoyer un mail à mon prof avec pour seul objet : “non.”\nPuis, j’ai vu un yaourt. Des fraises. Du chocolat noir.\nEt là, révélation : ce matin, j’allais me faire un bol digne d’un brunch Pinterest… dans ma cuisine de 9m².",
-    ingredients: ["1 yaourt (nature, grec, végétal… ce que t’as)", "Une poignée de muesli", "Quelques carrés de chocolat noir", "Des fraises (fraîches si t’as de la chance, surgelées sinon, ça passe)"],
-    instructions: `1. Verse le yaourt dans un bol. Respire. C’est le moment zen.\n2. Ajoute le muesli en pluie dramatique. Fais genre tu tournes une pub Bjorg.\n3. Dépose les fraises en mode esthétique (ou jette-les, on est pas là pour juger).\n4. Ajoute le chocolat noir : en petits morceaux, râpé, fondu, ou en gros carrés si t’as une matinée difficile.\n5. Regarde ton œuvre. Souris un peu. Puis mange.`,
-    note: 5,
+    histoire: "T’as du pain rassis ? Pas de problème, transforme-le en un délicieux pain perdu en quelques minutes.",
+    ingredients: ["4 tranches de pain rassis", "2 œufs", "200ml de lait", "50g de sucre", "1 c.à.s de beurre"],
+    instructions: `1. Mélange les œufs, le lait et le sucre dans un bol.\n2. Trempe les tranches de pain dans le mélange.\n3. Fais chauffer le beurre dans une poêle et fais dorer les tranches de pain des deux côtés.\n4. Sers chaud avec du sucre ou du sirop d’érable.`,
+    note: 4.5,
   }
-
 ];
 
 export default recettes;
