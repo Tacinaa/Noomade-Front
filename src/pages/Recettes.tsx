@@ -4,20 +4,20 @@ import "../styles/recettes.css";
 import recettesData from "../data/recettesData";
 
 // Import images
-import saladeImg from "../assets/images/recettes/salade.jpg";
-import gratinPatateDouceImg from "../assets/images/recettes/gratin_patate_douce.jpg"
-import jusCarotteImg from "../assets/images/recettes/jus carote orange.jpg"
-import laitAvoineImg from "../assets/images/recettes/lait avoine.jpg"
-import mousseChocoImg from "../assets/images/recettes/mousse chocolat.jpg"
-import patesChampiImg from "../assets/images/recettes/pates_champignons.jpg"
-import rizSauteImg from "../assets/images/recettes/riz_saute_aux_legumes.jpg"
-import smoothieFraiseBananeImg from "../assets/images/recettes/smoothie banane fraise.jpg"
-import soupeConcombreImg from "../assets/images/recettes/soupe_concombre.jpg"
-import tabouleImg from "../assets/images/recettes/taboule.jpg"
-import tartePommeImg from "../assets/images/recettes/tarte aux pommes.jpg"
-import patesPouletBroco from "../assets/images/recettes/pates broco poulet.jpg"
-import lasagnesLegume from "../assets/images/recettes/lasagnes legumes.jpg"
-import curryPoisChiche from "../assets/images/recettes/curry pois chiche.jpg"
+// import saladeImg from "../assets/images/recettes/salade.jpg";
+// import gratinPatateDouceImg from "../assets/images/recettes/gratin_patate_douce.jpg"
+// import jusCarotteImg from "../assets/images/recettes/jus carote orange.jpg"
+// import laitAvoineImg from "../assets/images/recettes/lait avoine.jpg"
+// import mousseChocoImg from "../assets/images/recettes/mousse chocolat.jpg"
+// import patesChampiImg from "../assets/images/recettes/pates_champignons.jpg"
+// import rizSauteImg from "../assets/images/recettes/riz_saute_aux_legumes.jpg"
+// import smoothieFraiseBananeImg from "../assets/images/recettes/smoothie banane fraise.jpg"
+// import soupeConcombreImg from "../assets/images/recettes/soupe_concombre.jpg"
+// import tabouleImg from "../assets/images/recettes/taboule.jpg"
+// import tartePommeImg from "../assets/images/recettes/tarte aux pommes.jpg"
+// import patesPouletBroco from "../assets/images/recettes/pates broco poulet.jpg"
+// import lasagnesLegume from "../assets/images/recettes/lasagnes legumes.jpg"
+// import curryPoisChiche from "../assets/images/recettes/curry pois chiche.jpg"
 
 
 type Recette = {
