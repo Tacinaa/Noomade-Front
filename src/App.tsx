@@ -9,6 +9,7 @@ import "./styles/header.css";
 import "./styles/app.css"; 
 import FicheRecette from "./pages/FicheRecette";
 import ScrollToTop from "./components/ScrollToTop";
+import ComingSoon from "./components/ComingSoon";
 
 const App: React.FC = () => {
   return (
@@ -23,6 +24,9 @@ const App: React.FC = () => {
             <Route path="/articles" element={<Tendances />} />
             <Route path="/alimentaire" element={<Recettes />} />
             <Route path="/recette/:id" element={<FicheRecette/>} />
+            <Route path="/tendances" element={<ComingSoon />} />
+            <Route path="/droguerie" element={<ComingSoon />} />
+            <Route path="/cosmetiques" element={<ComingSoon />} />
           </Routes>
         </main>
 
