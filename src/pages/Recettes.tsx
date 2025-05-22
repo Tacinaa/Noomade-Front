@@ -2,23 +2,7 @@ import React, { useEffect, useState, useMemo } from "react";
 import RecipeCard from "../components/RecipeCard";
 import "../styles/recettes.css";
 import recettesData from "../data/recettesData";
-
-// Import images
-// import saladeImg from "../assets/images/recettes/salade.jpg";
-// import gratinPatateDouceImg from "../assets/images/recettes/gratin_patate_douce.jpg"
-// import jusCarotteImg from "../assets/images/recettes/jus carote orange.jpg"
-// import laitAvoineImg from "../assets/images/recettes/lait avoine.jpg"
-// import mousseChocoImg from "../assets/images/recettes/mousse chocolat.jpg"
-// import patesChampiImg from "../assets/images/recettes/pates_champignons.jpg"
-// import rizSauteImg from "../assets/images/recettes/riz_saute_aux_legumes.jpg"
-// import smoothieFraiseBananeImg from "../assets/images/recettes/smoothie banane fraise.jpg"
-// import soupeConcombreImg from "../assets/images/recettes/soupe_concombre.jpg"
-// import tabouleImg from "../assets/images/recettes/taboule.jpg"
-// import tartePommeImg from "../assets/images/recettes/tarte aux pommes.jpg"
-// import patesPouletBroco from "../assets/images/recettes/pates broco poulet.jpg"
-// import lasagnesLegume from "../assets/images/recettes/lasagnes legumes.jpg"
-// import curryPoisChiche from "../assets/images/recettes/curry pois chiche.jpg"
-
+import { FaSearch } from "react-icons/fa";
 
 type Recette = {
   id: number;
@@ -37,7 +21,6 @@ type Recette = {
 
 const desiredOrder = ["entrée", "plat", "dessert", "boisson"];
 
-// Liste de tous les tags par catégorie
 const filters = {
   Regime: ["Végétarien", "Vegan"],
   Budget: ["Petit budget", "Budget moyen", "Budget élevé"],
@@ -51,10 +34,6 @@ const groupByType = (recettes: Recette[]) => {
     acc[recette.type].push(recette);
     return acc;
   }, {} as { [key: string]: Recette[] });
-
-  // Object.keys(grouped).forEach(type => {
-  //   grouped[type].sort((a, b) => b.id - a.id);
-  // });
 
   return grouped;
 };
@@ -72,6 +51,9 @@ const Recettes: React.FC = () => {
 
     return sortedGrouped;
   }, []);
+
+  const [searchTerm, setSearchTerm] = useState("");
+  const [showFilters, setShowFilters] = useState(false);
 
   const [selectedTags, setSelectedTags] = useState<{
     [category: string]: string[];
@@ -94,28 +76,28 @@ const Recettes: React.FC = () => {
 
   const matchesFilters = (recette: Recette) => {
     const tagSet = recette.tags.map((t) => t.toLowerCase());
-  
+
     return Object.entries(selectedTags).every(([category, selected]) => {
       if (selected.length === 0) return true;
-  
+
       if (category === "Regime") {
         return selected.some((tag) => {
-          if (tag === "Végétarien")
-            return tagSet.includes("végétarien") || tagSet.includes("vegan");
+          if (tag === "Végétarien") return tagSet.includes("végétarien") || tagSet.includes("vegan");
           if (tag === "Vegan") return tagSet.includes("vegan");
           return false;
         });
       }
-  
+
       if (category === "Alimentation") {
-        // Condition "ET" : tous les tags doivent être présents
         return selected.every((tag) => tagSet.includes(tag.toLowerCase()));
       }
-  
-      // Par défaut : condition "OU"
+
       return selected.some((tag) => tagSet.includes(tag.toLowerCase()));
     });
   };
+
+  const matchesSearch = (recette: Recette) =>
+    recette.titre.toLowerCase().includes(searchTerm.toLowerCase());
 
   const scrollLeft = (type: string) => {
     const container = document.getElementById(`grid-${type}`);
@@ -153,7 +135,6 @@ const Recettes: React.FC = () => {
 
   useEffect(() => {
     const listeners: (() => void)[] = [];
-
     Object.keys(grouped).forEach((type) => {
       const el = document.getElementById(`grid-${type}`);
       if (el) {
@@ -162,45 +143,59 @@ const Recettes: React.FC = () => {
         listeners.push(() => el.removeEventListener("scroll", onScroll));
       }
     });
-
-    return () => {
-      listeners.forEach((remove) => remove());
-    };
+    return () => listeners.forEach((remove) => remove());
   }, [grouped]);
 
   return (
     <div className="recettes-container">
       <h2 className="recettes-title">Nos recettes alimentaires</h2>
 
-      {/* Filtres */}
-      <div className="filters-container flex gap-4 justify-between">
-        {Object.entries(filters).map(([category, tags]) => (
-          <div key={category} className="filter-block">
-            <label className="filter-name block font-semibold text-md mb-2">{category}</label>
-            <div className="flex flex-wrap gap-2">
-              {tags.map((tag) => {
-                const isActive = selectedTags[category]?.includes(tag);
-                return (
-                  <button
-                    key={tag}
-                    onClick={() => toggleTag(category, tag)}
-                    className={`btn-tag ${
-                      isActive
-                        ? "filter-tag-active"
-                        : ""
-                    }`}
-                  >
-                    {tag}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        ))}
+      <div className="search-bar">
+        <FaSearch className="search-icon" />
+        <input
+          type="text"
+          placeholder="Rechercher..."
+          value={searchTerm}
+          onChange={(e) => setSearchTerm(e.target.value)}
+        />
       </div>
 
+      <p className="filterActivate" onClick={() => setShowFilters((prev) => !prev)}>
+        {showFilters ? "- de critères..." : "+ de critères..."}
+      </p>
+
+      {/* Filtres */}
+      {showFilters && (
+        <div className="filters-container flex gap-4 justify-between">
+          {Object.entries(filters).map(([category, tags]) => (
+            <div key={category} className="filter-block">
+              <label className="filter-name block font-semibold text-md mb-2">
+                {category}
+              </label>
+              <div className="flex flex-wrap gap-2">
+                {tags.map((tag) => {
+                  const isActive = selectedTags[category]?.includes(tag);
+                  return (
+                    <button
+                      key={tag}
+                      onClick={() => toggleTag(category, tag)}
+                      className={`btn-tag ${isActive ? "filter-tag-active" : ""}`}
+                    >
+                      {tag}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+
       {Object.entries(grouped).map(([type, recettes]) => {
-        const filtered = recettes.filter(matchesFilters);
+        const filtered = recettes
+          .filter(matchesSearch)
+          .filter((recette) => (showFilters ? matchesFilters(recette) : true));
+
         if (filtered.length === 0) return null;
 
         return (
