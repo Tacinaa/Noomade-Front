@@ -37,20 +37,7 @@ import smoothiePomme from "../assets/images/recette/Smoothie pomme.png";
 
 const recettes = [
   {
-    id: 44,
-    image: saladeEstivalImg,
-    titre: "Salade estivale",
-    duree: "15 min",
-    accroche: "Une salade fraîche et colorée pour l'été.",
-    tags: ["végétarien", "rapide"],
-    type: "entrée",
-    histoire: "Cette salade estivale est parfaite pour les journées chaudes. Elle est légère, rafraîchissante et pleine de saveurs.",
-    ingredients: ["1 concombre", "2 tomates", "100g de quinoa cuit", "1 c.à.s d’huile d’olive", "Jus de citron", "Sel, poivre"],
-    instructions: `1. Couper les légumes en petits morceaux.\n2. Mélanger avec le quinoa.\n3. Ajouter l’huile, le citron, le sel et le poivre.\n4. Servir frais.`,
-    note: 4.5,
-  },
-  {
-    id: 6,
+    id: 1,
     image: rizSauteImg,
     titre: "Riz sauté aux légumes",
     duree: "30 min",
@@ -63,7 +50,20 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 7,
+    id: 2,
+    image: saladeEstivalImg,
+    titre: "Salade estivale",
+    duree: "15 min",
+    accroche: "Une salade fraîche et colorée pour l'été.",
+    tags: ["végétarien", "rapide"],
+    type: "entrée",
+    histoire: "Cette salade estivale est parfaite pour les journées chaudes. Elle est légère, rafraîchissante et pleine de saveurs.",
+    ingredients: ["1 concombre", "2 tomates", "100g de quinoa cuit", "1 c.à.s d’huile d’olive", "Jus de citron", "Sel, poivre"],
+    instructions: `1. Couper les légumes en petits morceaux.\n2. Mélanger avec le quinoa.\n3. Ajouter l’huile, le citron, le sel et le poivre.\n4. Servir frais.`,
+    note: 4.5,
+  },
+  {
+    id: 3,
     image: smoothiePamplemousseImg,
     titre: "Smoothie pamplemousse",
     duree: "8 min",
@@ -76,7 +76,7 @@ const recettes = [
     note: 4.2,
   },
   {
-    id: 9,
+    id: 4,
     image: smoothiePomme,
     titre: "Smoothie à la pomme",
     duree: "5 min",
@@ -89,7 +89,7 @@ const recettes = [
     note: 3.9,
   },
   {
-    id: 15,
+    id: 5,
     image: aubergineMilanaiseImg,
     titre: "Aubergine à la milanaise et pâtes crème feta pistache",
     duree: "40 min",
@@ -102,7 +102,7 @@ const recettes = [
     note: 4,
   },
   {
-    id: 16,
+    id: 6,
     image: aubergineFriteImg,
     titre: "Aubergine Frits à la coréenne",
     duree: "30 min",
@@ -115,7 +115,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 17,
+    id: 7,
     image: burgerAubergineImg,
     titre: "Burger Aubergine Mozza",
     duree: "30 min",
@@ -128,7 +128,7 @@ const recettes = [
     note: 4.4,
   },
   {
-    id: 18,
+    id: 8,
     image: chiliConCarneImg,
     titre: "Chili con carne",
     duree: "1h",
@@ -141,7 +141,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 19,
+    id: 9,
     image: curryPoisChicheImg,
     titre: "Curry de pois chiche & naan maison",
     duree: "1h15",
@@ -154,7 +154,7 @@ const recettes = [
     note: 4,
   },
   {
-    id: 20,
+    id: 10,
     image: feuilleteRicotaImg,
     titre: "Feuilleté Ricotta Pistache",
     duree: "30 min",
@@ -167,7 +167,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 21,
+    id: 11,
     image: gnochisPestoImg,
     titre: "Gnocchis au pesto",
     duree: "25 min",
@@ -180,7 +180,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 22,
+    id: 12,
     image: gnochiStarImg,
     titre: "Gnocchis stars tomate-mozza",
     duree: "30 min",
@@ -193,7 +193,7 @@ const recettes = [
     note: 4.7,
   },
   {
-    id: 23,
+    id: 13,
     image: hotDogGratineImg,
     titre: "Hot-dog gratiné au four",
     duree: "30 min",
@@ -206,7 +206,7 @@ const recettes = [
     note: 4.4,
   },
   {
-    id: 24,
+    id: 14,
     image: limandePaneeRizImg,
     titre: "Limande panée et riz",
     duree: "30 min",
@@ -219,7 +219,7 @@ const recettes = [
     note: 4,
   },
   {
-    id: 25,
+    id: 15,
     image: pizzaMargheritaImg,
     titre: "Pizza margherita maison + roquette",
     duree: "1h",
@@ -232,7 +232,7 @@ const recettes = [
     note: 3.7,
   },
   {
-    id: 26,
+    id: 16,
     image: pokeBowlImg,
     titre: "Poke bowl saumon avocat",
     duree: "30 min",
@@ -245,7 +245,7 @@ const recettes = [
     note: 4,
   },
   {
-    id: 27,
+    id: 17,
     image: risottoChorizoImg,
     titre: "Risotto au chorizo",
     duree: "40 min",
@@ -258,7 +258,7 @@ const recettes = [
     note: 3.5,
   },
   {
-    id: 28,
+    id: 18,
     image: risottoPestoImg,
     titre: "Risotto au pesto basilic-menthe",
     duree: "40 min",
@@ -271,7 +271,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 29,
+    id: 19,
     image: saladeBurattaAbricotImg,
     titre: "Salade burrata abricots grillés speck",
     duree: "20 min",
@@ -284,7 +284,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 30,
+    id: 20,
     image: saladeBurrataTomateAvocatImg,
     titre: "Salade burrata, tomate, avocat, jambon cru",
     duree: "15 min",
@@ -297,7 +297,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 31,
+    id: 21,
     image: saladeConcombreFraiseImg,
     titre: "Salade Concombre Fraise Feta",
     duree: "15 min",
@@ -310,7 +310,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 32,
+    id: 22,
     image: sushiConcombreSaumonImg,
     titre: "Sushi Concombre Saumon Fromage et Toast crème Avocat Fromage Frais",
     duree: "30 min",
@@ -323,7 +323,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 33,
+    id: 23,
     image: toastTomateImg,
     titre: "Toast Tomate Mozza Concombre Feta",
     duree: "15 min",
@@ -336,7 +336,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 34,
+    id: 24,
     image: bananaBreadImg,
     titre: "Banana bread",
     duree: "1h",
@@ -349,7 +349,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 35,
+    id: 25,
     image: painPerduImg,
     titre: "Pain perdu",
     duree: "10 min",
@@ -362,7 +362,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 36,
+    id: 26,
     image: tarteFraiseGlaceChocoImg,
     titre: "Tarte fraise glace choco",
     duree: "45 min",
@@ -375,7 +375,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 37,
+    id: 27,
     image: cookieBownImg,
     titre: "Cookie bowl",
     duree: "3 min",
@@ -388,7 +388,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 38,
+    id: 28,
     image: quicheLoraineImg,
     titre: "Quiche lorraine façon NooMade",
     duree: "1h",
@@ -401,7 +401,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 39,
+    id: 29,
     image: cackeChorizoImg,
     titre: "Cake chorizo",
     duree: "1h",
@@ -414,7 +414,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 40,
+    id: 30,
     image: cookieGeantImg,
     titre: "Cookie géant",
     duree: "15 min",
@@ -428,7 +428,7 @@ const recettes = [
   },
 
   {
-    id: 41,
+    id: 31,
     image: bananeFlambeImg,
     titre: "Banane flambée",
     duree: "10 min",
@@ -441,7 +441,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 42,
+    id: 32,
     image: omelleteGourmandeImg,
     titre: "Omelette gourmande fromagère",
     duree: "15 min",
@@ -450,11 +450,11 @@ const recettes = [
     type: "plat",
     histoire: "T’as envie d’un repas rapide et gourmand ? Cette omelette fromagère est parfaite pour un dîner improvisé.",
     ingredients: ["3 œufs", "50g de brie", "30g de gruyère râpé", "1 c.à.s de crème fraîche", "Sel, poivre", "1 c.à.s de beurre"],
-    instructions: `1. Battez les œufs avec la crème fraîche, le sel et le poivre.\n2. Faites chauffer le beurre dans une poêle.\n3. Versez les œufs battus et laissez cuire à feu doux.\n4. Ajoutez le brie en morceaux et le gruyère râpé sur une moitié de l’omelette.\n5. Pliez l’omelette en deux et laissez cuire encore 1 minute.\n6. Servez chaud avec une salade verte.`,
+    instructions: `1. Battez les œufs avec la crème fraîche, le sel et le poivre.\n2. Faites chauffer le beurre dans une poêle.\n3. Versez les œufs battus et laissez cuire à feu doux.\n4. Ajoutez le brie en morceaux et le gruyère râpé sur l’omelette.\n5. Servez chaud avec une salade verte.`,
     note: 4.5,
   },
   {
-    id: 43,
+    id: 33,
     image: saladeTomateLardonMozzaImg,
     titre: "Salade tomate lardon mozzarella",
     duree: "15 min",
@@ -467,7 +467,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 44,
+    id: 34,
     image: smoothieFraiseImg,
     titre: "Smoothie fraise",
     duree: "10 min",

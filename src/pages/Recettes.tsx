@@ -15,6 +15,7 @@ type Recette = {
   ingredients: string[];
   instructions: string;
   note: number;
+  tips?: string[];
 };
 
 const desiredOrder = ["plat", "entrée", "dessert", "boisson"];
@@ -26,9 +27,9 @@ const groupByType = (recettes: Recette[]) => {
     return acc;
   }, {} as { [key: string]: Recette[] });
 
-  Object.keys(grouped).forEach(type => {
-    grouped[type].sort((a, b) => b.id - a.id);
-  });
+  // Object.keys(grouped).forEach(type => {
+  //   grouped[type].sort((a, b) => b.id - a.id);
+  // });
 
   return grouped;
 };
