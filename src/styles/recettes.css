@@ -84,3 +84,51 @@
   .scroll-btn.right {
     right: 0;
   }  
+
+  button.active-tag {
+    background-color: #34d399;
+    color: white;
+    border-color: #10b981;
+  }
+  
+  .filters-container {
+    display: flex;
+  }
+
+  .filter-block {
+    padding: 2%;
+  }
+
+  .btn-tag {
+    padding: 6px 10px;
+    margin: 1%;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid #7e9167;
+    background-color: rgb(255, 255, 255);
+    color: #7e9167;
+  }
+
+  .btn-tag:hover {
+    background-color: rgba(126, 145, 103, 0.15);
+    color: #535d4a;
+  }
+
+  .filter-name {
+    color: #535d4a;
+    text-align: center;
+    display: flex;
+  }
+
+  .filter-tag-active {
+    background-color: #7e9167;
+    color: white;
+  }
+
+  .filter-tag-active:hover {
+    background-color: #5f7153;
+    color: white;
+  }

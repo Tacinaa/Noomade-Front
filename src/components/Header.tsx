@@ -2,15 +2,15 @@ import React from "react";
 import { NavLink } from "react-router-dom";
 import "../styles/header.css";
 import logo from "../assets/images/logos/logo.svg";
-import { FaSearch } from "react-icons/fa";
+// import { FaSearch } from "react-icons/fa";
 
 const Header: React.FC = () => {
   return (
     <header className="header">
-      <div className="search-bar">
+      {/* <div className="search-bar">
         <FaSearch className="search-icon" />
         <input type="text" placeholder="Rechercher..." />
-      </div>
+      </div> */}
 
       <div className="logo">
         <a href="/">

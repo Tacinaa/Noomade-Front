@@ -125,6 +125,7 @@
 
 .fiche-histoire {
   background-color: #f8f4ef;
+  white-space: pre-line;
   border-left: 4px solid #d1bfa3;
   padding: 15px;
   font-style: italic;

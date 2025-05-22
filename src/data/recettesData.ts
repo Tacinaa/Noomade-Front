@@ -32,12 +32,26 @@ import saladeTomateLardonMozzaImg from "../assets/images/recette/salade tomate l
 import smoothiePamplemousseImg from "../assets/images/recette/Smoothie pamplemouse.jpeg";
 import smoothieFraiseImg from "../assets/images/recette/Smoothie fraise.png";
 import smoothiePomme from "../assets/images/recette/Smoothie pomme.png";
+import yaoutMagiqueImg from "../assets/images/recette/yaourt magique.png";
 
 
 
 const recettes = [
   {
-    id: 44,
+    id: 1,
+    image: rizSauteImg,
+    titre: "Riz sauté aux légumes",
+    duree: "20 min",
+    accroche: "La salade de riz qui a sauvé mon midi (et peut-être ma semaine)",
+    tags: ["végétarien", "healthy"],
+    type: "plat",
+    histoire: "Il était midi. Mon estomac criait famine.\nJ'avais 12 notifications, 3 mails à répondre et 0 motivation pour cuisiner.\nMais j’ai ouvert le frigo, j’ai vu…\n\n- un demi-poivron\n- deux tomates pas encore à l’article de la mort\n- une boîte de maïs\n- du thon\n- un sachet de riz qui me faisait de l’œil depuis septembre\n\nEt là, j’ai su : le destin m’offrait une salade de riz.\nPas fancy, pas Instagrammable… mais efficace, rapide, et réconfortante.\n",
+    ingredients: ["½ poivron (rouge, vert ou celui qui pleure dans ton bac à légumes)", "2 tomates", "1 petite boîte de maïs", "1 sachet de riz (cuisson rapide = bonheur)", "Du thon en boîte (nature ou déjà aromatisé, sinon on l’aromatise soi-même !)"],
+    instructions: `1. Fais cuire ton riz comme un·e pro (ou comme t’as le temps). Laisse tiédir.\n2. Coupe le poivron en petits dés. Pareil pour les tomates.\n3. Égoutte le maïs et ajoute-le dans un grand saladier.\n4. Ajoute le thon. Si t’as que du nature, un peu de jus de citron + herbes + huile d’olive, ça change tout.\n5. Balance tout dans le saladier avec le riz. Mélange, goûte, ajuste l’assaisonnement.\n6. Admire. Mange. Respire. Tu viens de survivre un midi de plus.`,
+    note: 4.5,
+  },
+  {
+    id: 2,
     image: saladeEstivalImg,
     titre: "Salade estivale",
     duree: "15 min",
@@ -50,20 +64,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 6,
-    image: rizSauteImg,
-    titre: "Riz sauté aux légumes",
-    duree: "30 min",
-    accroche: "Un classique asiatique revisité en version healthy.",
-    tags: ["vegan", "rapide"],
-    type: "plat",
-    histoire: "T’es fauché ? T’as pas le temps ? Et en plus, t’es en manque d’idée ? Ce riz sauté est là pour sauver ton estomac et ton portefeuille.",
-    ingredients: ["200g de riz cuit", "1 carotte", "1 courgette", "2 c.à.s de sauce soja", "1 c.à.s d’huile de sésame", "Sel, poivre"],
-    instructions: `1. Coupe les légumes en petits morceaux.\n2. Fais chauffer l’huile dans une poêle et fais revenir les légumes.\n3. Ajoute le riz cuit et la sauce soja, mélange bien.\n4. Assaisonne avec du sel et du poivre, et c’est prêt !`,
-    note: 4.5,
-  },
-  {
-    id: 7,
+    id: 3,
     image: smoothiePamplemousseImg,
     titre: "Smoothie pamplemousse",
     duree: "8 min",
@@ -76,7 +77,7 @@ const recettes = [
     note: 4.2,
   },
   {
-    id: 9,
+    id: 4,
     image: smoothiePomme,
     titre: "Smoothie à la pomme",
     duree: "5 min",
@@ -89,7 +90,7 @@ const recettes = [
     note: 3.9,
   },
   {
-    id: 15,
+    id: 5,
     image: aubergineMilanaiseImg,
     titre: "Aubergine à la milanaise et pâtes crème feta pistache",
     duree: "40 min",
@@ -102,7 +103,7 @@ const recettes = [
     note: 4,
   },
   {
-    id: 16,
+    id: 6,
     image: aubergineFriteImg,
     titre: "Aubergine Frits à la coréenne",
     duree: "30 min",
@@ -115,7 +116,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 17,
+    id: 7,
     image: burgerAubergineImg,
     titre: "Burger Aubergine Mozza",
     duree: "30 min",
@@ -128,7 +129,7 @@ const recettes = [
     note: 4.4,
   },
   {
-    id: 18,
+    id: 8,
     image: chiliConCarneImg,
     titre: "Chili con carne",
     duree: "1h",
@@ -141,7 +142,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 19,
+    id: 9,
     image: curryPoisChicheImg,
     titre: "Curry de pois chiche & naan maison",
     duree: "1h15",
@@ -154,7 +155,7 @@ const recettes = [
     note: 4,
   },
   {
-    id: 20,
+    id: 10,
     image: feuilleteRicotaImg,
     titre: "Feuilleté Ricotta Pistache",
     duree: "30 min",
@@ -167,7 +168,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 21,
+    id: 11,
     image: gnochisPestoImg,
     titre: "Gnocchis au pesto",
     duree: "25 min",
@@ -180,7 +181,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 22,
+    id: 12,
     image: gnochiStarImg,
     titre: "Gnocchis stars tomate-mozza",
     duree: "30 min",
@@ -193,7 +194,7 @@ const recettes = [
     note: 4.7,
   },
   {
-    id: 23,
+    id: 13,
     image: hotDogGratineImg,
     titre: "Hot-dog gratiné au four",
     duree: "30 min",
@@ -206,7 +207,7 @@ const recettes = [
     note: 4.4,
   },
   {
-    id: 24,
+    id: 14,
     image: limandePaneeRizImg,
     titre: "Limande panée et riz",
     duree: "30 min",
@@ -219,7 +220,7 @@ const recettes = [
     note: 4,
   },
   {
-    id: 25,
+    id: 15,
     image: pizzaMargheritaImg,
     titre: "Pizza margherita maison + roquette",
     duree: "1h",
@@ -232,7 +233,7 @@ const recettes = [
     note: 3.7,
   },
   {
-    id: 26,
+    id: 16,
     image: pokeBowlImg,
     titre: "Poke bowl saumon avocat",
     duree: "30 min",
@@ -245,20 +246,20 @@ const recettes = [
     note: 4,
   },
   {
-    id: 27,
+    id: 17,
     image: risottoChorizoImg,
     titre: "Risotto au chorizo",
     duree: "40 min",
-    accroche: "Un plat crémeux et savoureux.",
+    accroche: "🍛 Le risotto qui m’a fait croire que j’étais un·e chef étoilé·e (alors que j’ai cramé un oignon)",
     tags: ["confort food", "rapide"],
     type: "plat",
-    histoire: "Ce risotto au chorizo est parfait pour les soirées où tu veux te régaler sans trop d’effort.",
-    ingredients: ["200g de riz arborio", "1 oignon", "100g de chorizo", "500ml de bouillon de légumes", "50g de parmesan râpé", "1 c.à.s d’huile d’olive"],
-    instructions: `1. Émince l’oignon et fais-le revenir dans l’huile d’olive.\n2. Ajoute le riz et fais-le nacrer.\n3. Verse le bouillon chaud petit à petit en remuant jusqu’à absorption.\n4. Incorpore le chorizo coupé en rondelles et le parmesan.\n5. Sers chaud et savoure !`,
+    histoire: "C’est l’histoire d’un soir.\nTrop tôt pour dormir, trop tard pour commander.\nJ’ouvre le placard : riz à risotto. Je l’avais acheté un jour de grande ambition.\nFrigo ? Un poivron, un reste de sauce tomate, un bout de chorizo qui traînait là depuis l’épisode 4 de ma série.\nJe savais pas trop ce que j’allais faire, mais j’ai mis une musique italienne et j’ai lancé la casserole.\nSpoiler alert : j’ai créé une masterclass.",
+    ingredients: ["1 verre de riz à risotto", "1 oignon", "½ poivron", "Un peu de sauce tomate (environ 3-4 cuillères à soupe)", "Du chorizo (doux ou fort, on respecte tous les caractères)", "Huile d’olive, eau (ou bouillon si t’es fancy), sel, poivre"],
+    instructions: `1. Fais revenir l’oignon émincé dans une poêle avec un peu d’huile. Quand ça commence à sentir bon → good sign.\n2. Ajoute le poivron coupé en petits morceaux. Laisse fondre doucement.\n3. Ajoute le riz à sec. Mélange 1 à 2 minutes jusqu’à ce qu’il devienne un peu transparent (ça s’appelle nacrer → t’as déjà un vocabulaire de chef).\n4. Verse un peu d’eau chaude ou du bouillon, louche après louche, en remuant.\n5.Pendant ce temps, coupe le chorizo et ajoute-le à mi-cuisson. Il va fondre, parfumer, faire le show.\n6. Ajoute la sauce tomate vers la fin, juste assez pour lier le tout et colorer.\n7. Goûte, assaisonne, pleure de fierté. `,
     note: 3.5,
   },
   {
-    id: 28,
+    id: 18,
     image: risottoPestoImg,
     titre: "Risotto au pesto basilic-menthe",
     duree: "40 min",
@@ -271,7 +272,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 29,
+    id: 19,
     image: saladeBurattaAbricotImg,
     titre: "Salade burrata abricots grillés speck",
     duree: "20 min",
@@ -284,7 +285,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 30,
+    id: 20,
     image: saladeBurrataTomateAvocatImg,
     titre: "Salade burrata, tomate, avocat, jambon cru",
     duree: "15 min",
@@ -297,7 +298,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 31,
+    id: 21,
     image: saladeConcombreFraiseImg,
     titre: "Salade Concombre Fraise Feta",
     duree: "15 min",
@@ -310,7 +311,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 32,
+    id: 22,
     image: sushiConcombreSaumonImg,
     titre: "Sushi Concombre Saumon Fromage et Toast crème Avocat Fromage Frais",
     duree: "30 min",
@@ -323,7 +324,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 33,
+    id: 23,
     image: toastTomateImg,
     titre: "Toast Tomate Mozza Concombre Feta",
     duree: "15 min",
@@ -336,7 +337,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 34,
+    id: 24,
     image: bananaBreadImg,
     titre: "Banana bread",
     duree: "1h",
@@ -349,7 +350,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 35,
+    id: 25,
     image: painPerduImg,
     titre: "Pain perdu",
     duree: "10 min",
@@ -362,7 +363,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 36,
+    id: 26,
     image: tarteFraiseGlaceChocoImg,
     titre: "Tarte fraise glace choco",
     duree: "45 min",
@@ -375,7 +376,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 37,
+    id: 27,
     image: cookieBownImg,
     titre: "Cookie bowl",
     duree: "3 min",
@@ -388,7 +389,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 38,
+    id: 28,
     image: quicheLoraineImg,
     titre: "Quiche lorraine façon NooMade",
     duree: "1h",
@@ -401,7 +402,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 39,
+    id: 29,
     image: cackeChorizoImg,
     titre: "Cake chorizo",
     duree: "1h",
@@ -414,7 +415,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 40,
+    id: 30,
     image: cookieGeantImg,
     titre: "Cookie géant",
     duree: "15 min",
@@ -428,7 +429,7 @@ const recettes = [
   },
 
   {
-    id: 41,
+    id: 31,
     image: bananeFlambeImg,
     titre: "Banane flambée",
     duree: "10 min",
@@ -441,7 +442,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 42,
+    id: 32,
     image: omelleteGourmandeImg,
     titre: "Omelette gourmande fromagère",
     duree: "15 min",
@@ -450,11 +451,11 @@ const recettes = [
     type: "plat",
     histoire: "T’as envie d’un repas rapide et gourmand ? Cette omelette fromagère est parfaite pour un dîner improvisé.",
     ingredients: ["3 œufs", "50g de brie", "30g de gruyère râpé", "1 c.à.s de crème fraîche", "Sel, poivre", "1 c.à.s de beurre"],
-    instructions: `1. Battez les œufs avec la crème fraîche, le sel et le poivre.\n2. Faites chauffer le beurre dans une poêle.\n3. Versez les œufs battus et laissez cuire à feu doux.\n4. Ajoutez le brie en morceaux et le gruyère râpé sur une moitié de l’omelette.\n5. Pliez l’omelette en deux et laissez cuire encore 1 minute.\n6. Servez chaud avec une salade verte.`,
+    instructions: `1. Battez les œufs avec la crème fraîche, le sel et le poivre.\n2. Faites chauffer le beurre dans une poêle.\n3. Versez les œufs battus et laissez cuire à feu doux.\n4. Ajoutez le brie en morceaux et le gruyère râpé sur l’omelette.\n5. Servez chaud avec une salade verte.`,
     note: 4.5,
   },
   {
-    id: 43,
+    id: 33,
     image: saladeTomateLardonMozzaImg,
     titre: "Salade tomate lardon mozzarella",
     duree: "15 min",
@@ -467,7 +468,7 @@ const recettes = [
     note: 4.5,
   },
   {
-    id: 44,
+    id: 34,
     image: smoothieFraiseImg,
     titre: "Smoothie fraise",
     duree: "10 min",
@@ -478,6 +479,19 @@ const recettes = [
     ingredients: ["200g de fraises", "200ml de lait (ou lait végétal)", "1 c.à.s de miel", "Quelques glaçons"],
     instructions: `1. Lavez et équeutez les fraises.\n2. Mettez les fraises, le lait, le miel et les glaçons dans un blender.\n3. Mixez jusqu’à obtenir une texture lisse.\n4. Versez dans un verre et dégustez immédiatement.`,
     note: 4.5,
+  },
+  {
+    id: 35,
+    image: yaoutMagiqueImg,
+    titre: "Yaourt magique",
+    duree: "1 min",
+    accroche: "🍓 Le bol qui m’a ramené à la vie un lundi matin",
+    tags: ["rapide", "healthy"],
+    type: "dessert",
+    histoire: "Il était 8h12.\nMon réveil a sonné 4 fois. J’étais à deux doigts d’envoyer un mail à mon prof avec pour seul objet : “non.”\nPuis, j’ai vu un yaourt. Des fraises. Du chocolat noir.\nEt là, révélation : ce matin, j’allais me faire un bol digne d’un brunch Pinterest… dans ma cuisine de 9m².",
+    ingredients: ["1 yaourt (nature, grec, végétal… ce que t’as)", "Une poignée de muesli", "Quelques carrés de chocolat noir", "Des fraises (fraîches si t’as de la chance, surgelées sinon, ça passe)"],
+    instructions: `1. Verse le yaourt dans un bol. Respire. C’est le moment zen.\n2. Ajoute le muesli en pluie dramatique. Fais genre tu tournes une pub Bjorg.\n3. Dépose les fraises en mode esthétique (ou jette-les, on est pas là pour juger).\n4. Ajoute le chocolat noir : en petits morceaux, râpé, fondu, ou en gros carrés si t’as une matinée difficile.\n5. Regarde ton œuvre. Souris un peu. Puis mange.`,
+    note: 5,
   }
 
 ];
