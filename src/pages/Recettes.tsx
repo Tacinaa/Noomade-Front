@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useMemo, useRef } from "react";
+import React, { useEffect, useState, useMemo } from "react";
 import RecipeCard from "../components/RecipeCard";
 import "../styles/recettes.css";
 import recettesData from "../data/recettesData";
