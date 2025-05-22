@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import TrendCard from "../components/TrendCard";
 import "../styles/tendances.css";
-import { Comment } from "../components/CommentSection";
+import CommentSection, { Comment } from "../components/CommentSection";
 import { useLocation } from "react-router-dom";
 
 import imgVoyage2 from "../assets/images/recettes/jus carote orange.jpg";
@@ -129,30 +129,52 @@ Ce que j'ai pigé :
     },
 ];
 
-const groupByCategorie = (tendances: Tendance[]) => {
-    return tendances.reduce((acc, tendance) => {
-        if (!acc[tendance.categorie]) acc[tendance.categorie] = [];
-        acc[tendance.categorie].push(tendance);
-        return acc;
-    }, {} as { [key: string]: Tendance[] });
-};
-
 const Tendances: React.FC = () => {
     const location = useLocation();
     const searchParams = new URLSearchParams(location.search);
     const articleId = searchParams.get('article');
     const [selectedTendance, setSelectedTendance] = useState<Tendance | null>(null);
+    const [tendancesState, setTendancesState] = useState<Tendance[]>(tendances);
 
     useEffect(() => {
         if (articleId) {
-            const article = tendances.find(t => t.id === parseInt(articleId));
+            const article = tendancesState.find(t => t.id === parseInt(articleId));
             if (article) {
                 setSelectedTendance(article);
             }
         }
-    }, [articleId]);
+    }, [articleId, tendancesState]);
 
-    const grouped = groupByCategorie(tendances);
+    const handleAddComment = (tendanceId: number, newComment: Omit<Comment, 'id' | 'date'>) => {
+        setTendancesState(prevTendances => {
+            return prevTendances.map(tendance => {
+                if (tendance.id === tendanceId) {
+                    return {
+                        ...tendance,
+                        comments: [
+                            ...tendance.comments,
+                            {
+                                id: tendance.comments.length + 1,
+                                ...newComment,
+                                date: new Date().toLocaleDateString()
+                            }
+                        ]
+                    };
+                }
+                return tendance;
+            });
+        });
+    };
+
+    const groupByCategorie = (tendances: Tendance[]) => {
+        return tendances.reduce((acc, tendance) => {
+            if (!acc[tendance.categorie]) acc[tendance.categorie] = [];
+            acc[tendance.categorie].push(tendance);
+            return acc;
+        }, {} as { [key: string]: Tendance[] });
+    };
+
+    const grouped = groupByCategorie(tendancesState);
 
     const scrollLeft = (categorie: string) => {
         const container = document.getElementById(`grid-${categorie}`);
@@ -265,7 +287,13 @@ const Tendances: React.FC = () => {
                         <h2>{selectedTendance.titre}</h2>
                         <img src={selectedTendance.image} alt={selectedTendance.titre} />
                         <p className="modal-date">{selectedTendance.date}</p>
-                        <div className="modal-description">{selectedTendance.description}</div>
+                        <div className="modal-description" style={{ whiteSpace: 'pre-line' }}>{selectedTendance.description}</div>
+                        <div className="comments-container">
+                            <CommentSection
+                                comments={selectedTendance.comments}
+                                onAddComment={(comment) => handleAddComment(selectedTendance.id, comment)}
+                            />
+                        </div>
                     </div>
                 </div>
             )}
